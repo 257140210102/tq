@@ -1,0 +1,317 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+
+Trong hệ thống máy tính, 1 Kilobyte (KB) tương đương với bao nhiêu bit?
+A. 1024 bit
+*B. 8192 bit
+C. 8000 bit
+D. 1000 bit
+> Vì 1 KB = 1024 Byte và mỗi 1 Byte = 8 bit, nên 1 KB = 1024 x 8 = 8192 bit.
+
+Thành phần phần cứng nào chịu trách nhiệm duy trì thời gian thực (ngày, giờ hệ thống) và lưu giữ các thiết lập cấu hình BIOS trên bo mạch chủ ngay cả khi rút phích cắm điện máy tính?
+A. Thanh nhớ RAM
+*B. Pin CMOS (CMOS Battery)
+C. Quạt tản nhiệt CPU
+D. Ổ đĩa quang DVD
+> Pin CMOS cung cấp nguồn điện nhỏ liên tục cho chip nhớ CMOS để lưu đồng hồ hệ thống và cấu hình khởi động cơ bản.
+
+Tốc độ truyền dữ liệu của chuẩn kết nối USB 3.0 (thường có lõi nhựa màu xanh dương bên trong đầu cắm) nhanh hơn đáng kể so với chuẩn USB 2.0 cũ là nhờ yếu tố nào?
+A. Sử dụng sóng hồng ngoại thay cho dây dẫn
+*B. Bổ sung thêm các chân tiếp xúc truyền dẫn dữ liệu song song tốc độ cao (lên tới 5 Gbps so với 480 Mbps của USB 2.0)
+C. Không cần kết nối với bo mạch chủ
+D. Chỉ truyền được dữ liệu văn bản thuần túy
+> USB 3.0 nâng cấp băng thông truyền tải gấp khoảng 10 lần USB 2.0, giúp sao chép tệp tin dung lượng lớn nhanh chóng.
+
+Trong các thiết bị lưu trữ sau đây, thiết bị nào có tốc độ truy xuất dữ liệu chậm nhất do sử dụng cơ chế đọc ghi cơ học bằng tia laser hoặc đầu từ quay?
+A. Bộ nhớ đệm Cache trong CPU
+B. Bộ nhớ trong RAM
+C. Ổ đĩa thể rắn SSD
+*D. Ổ đĩa quang CD/DVD
+> Theo tháp phân cấp bộ nhớ, tốc độ giảm dần từ: Thanh ghi -> Cache -> RAM -> SSD -> HDD -> Đĩa quang CD/DVD.
+
+Thiết bị nào sau đây đóng vai trò chuyển đổi tín hiệu số từ máy tính thành tín hiệu tương tự để truyền qua đường dây điện thoại hoặc cáp viễn thông và ngược lại (Modulate - Demodulate)?
+A. Scanner
+*B. Modem
+C. Plotter
+D. UPS
+> Modem (Modulator-Demodulator) điều chế và giải điều chế tín hiệu giúp kết nối hệ thống mạng gia đình/văn phòng với nhà cung cấp dịch vụ Internet (ISP).
+
+Máy vẽ (Plotter) là thiết bị xuất chuyên dụng thường được sử dụng trong lĩnh vực nào?
+A. Nghe nhạc giải trí cá nhân
+*B. In ấn các bản vẽ kỹ thuật, bản đồ địa chính, sơ đồ kiến trúc và áp phích quảng cáo khổ lớn với độ chính xác đường nét cao
+C. Quét mã vạch tại quầy thu ngân siêu thị
+D. Nhập dữ liệu vân tay chấm công
+> Plotter xuất bản vẽ vector khổ lớn (A1, A0) phục vụ ngành kỹ thuật, xây dựng và thiết kế công nghiệp.
+
+Trong cấu trúc mạng máy tính, kiểu kết nối hình sao (Star Topology) có đặc điểm gì?
+A. Tất cả các máy tính nối nối tiếp nhau trên một sợi cáp trục duy nhất
+*B. Tất cả các máy trạm đều kết nối trực tiếp về một thiết bị trung tâm (như Switch hoặc Hub); nếu một dây cáp trạm bị đứt thì các trạm khác vẫn hoạt động bình thường
+C. Các máy tính nối thành một vòng tròn khép kín không có thiết bị trung tâm
+D. Không thể sử dụng cáp mạng xoắn đôi
+> Mô hình hình sao phổ biến nhất hiện nay nhờ tính ổn định cao, dễ quản lý và dễ cô lập sự cố từng nút mạng.
+
+Tên miền dịch vụ của nhà cung cấp Internet (ISP - Internet Service Provider) tại Việt Nam thuộc nhóm các đơn vị nào sau đây?
+A. Microsoft, Apple, Google
+*B. VNPT, Viettel, FPT Telecom
+C. Dell, HP, Asus
+D. Intel, AMD, NVIDIA
+> VNPT, Viettel và FPT là các nhà cung cấp hạ tầng viễn thông và dịch vụ kết nối Internet (ISP) hàng đầu tại Việt Nam.
+
+Sự khác biệt giữa phần mềm hệ thống (System Software) và phần mềm tiện ích (Utility Software) là gì?
+A. Phần mềm tiện ích không cần hệ điều hành vẫn chạy được
+*B. Phần mềm hệ thống (như hệ điều hành) vận hành toàn bộ phần cứng máy tính, còn phần mềm tiện ích (như phần mềm nén tệp, chống phân mảnh đĩa, diệt virus) hỗ trợ bảo trì, tối ưu và bảo vệ hệ thống
+C. Phần mềm hệ thống chỉ dùng để chơi trò chơi
+D. Hai khái niệm này hoàn toàn trái ngược nhau
+> Phần mềm tiện ích bổ sung các công cụ chuyên biệt giúp quản lý, chẩn đoán và nâng cao hiệu suất hoạt động của máy tính.
+
+Kỹ thuật tấn công "Kỹ thuật xã hội" (Social Engineering) trong an toàn thông tin là gì?
+A. Sử dụng siêu máy tính để phá vỡ thuật toán mã hóa
+*B. Thao túng tâm lý con người (qua sự tin tưởng, sợ hãi, tò mò hoặc lòng tham) để lừa nạn nhân tự tiết lộ mật khẩu, mã OTP hoặc thông tin bảo mật
+C. Sửa chữa các phần mềm mạng xã hội
+D. Nâng cấp đường truyền cáp quang
+> Social Engineering khai thác điểm yếu tâm lý của con người thay vì lỗ hổng kỹ thuật của phần mềm.
+
+Khi làm việc với máy tính xách tay (Laptop) trong thời gian dài tại bàn làm việc cố định, giải pháp công thái học nào giúp tránh tình trạng cúi gập cổ gây đau mỏi đốt sống cổ?
+A. Đặt laptop xuống dưới ghế ngồi
+*B. Sử dụng giá đỡ nâng cao màn hình laptop ngang tầm mắt kết hợp với bàn phím rời và chuột rời
+C. Nằm sấp trên sàn nhà để gõ phím
+D. Giảm độ sáng màn hình xuống mức 0%
+> Nâng màn hình ngang tầm mắt và dùng phím chuột rời giúp duy trì tư thế cột sống thẳng tự nhiên giống như máy tính để bàn.
+
+Trên hệ điều hành Windows, tổ hợp phím nào dùng để đóng nhanh cửa sổ ứng dụng đang hoạt động hiện hành (hoặc mở hộp thoại tắt máy khi đang ở màn hình Desktop)?
+A. Ctrl + F4
+*B. Alt + F4
+C. Shift + F4
+D. Windows + F4
+> Alt + F4 đóng toàn bộ chương trình đang chạy ở cửa sổ hiện tại (khác với Ctrl + F4 chỉ đóng một thẻ/tài liệu con bên trong chương trình).
+
+Trên Windows, công cụ "Task Scheduler" có chức năng gì?
+A. Đếm số lượng từ trong tài liệu Word
+*B. Lập lịch trình tự động chạy các chương trình, tập lệnh hoặc tác vụ bảo trì hệ thống vào một thời điểm hoặc sự kiện định trước
+C. Thiết kế bài trình chiếu PowerPoint
+D. Chỉnh sửa hình ảnh nghệ thuật
+> Task Scheduler tự động hóa các công việc định kỳ trên máy tính như sao lưu dữ liệu, quét virus hoặc dọn dẹp hệ thống.
+
+Trong Windows File Explorer, để xem dung lượng đã sử dụng và dung lượng còn trống của các phân vùng ổ đĩa cứng (như ổ C:, ổ D:), ta mở mục nào?
+A. Recycle Bin
+*B. This PC (hoặc My Computer)
+C. Control Panel -> Fonts
+D. Network
+> Cửa sổ This PC hiển thị trực quan thanh trạng thái dung lượng của từng phân vùng ổ cứng và thiết bị lưu trữ đang kết nối.
+
+Khi sao chép một tập tin từ thư mục này sang thư mục khác trên CÙNG một phân vùng ổ đĩa (ví dụ từ D:\BaiTap sang D:\LuuTru) bằng cách kéo thả chuột trái thông thường, hệ điều hành Windows sẽ thực hiện hành động gì?
+A. Sao chép (Copy) tạo thêm một bản mới
+*B. Di chuyển (Move) tập tin sang thư mục đích
+C. Xóa tập tin khỏi máy tính
+D. Tạo một tệp nén .zip
+> Kéo thả chuột trái trên cùng một ổ đĩa mặc định là Move (Di chuyển), còn kéo thả sang ổ đĩa khác mặc định là Copy (Sao chép).
+
+Trên Windows, để chụp ảnh duy nhất cửa sổ ứng dụng đang mở (Active Window) vào bộ nhớ tạm (Clipboard) để dán vào Word hoặc Paint, ta nhấn tổ hợp phím nào?
+A. Ctrl + PrtSc
+*B. Alt + PrtSc
+C. Shift + PrtSc
+D. Windows + E
+> Alt + PrtSc chỉ chụp gọn cửa sổ đang được chọn làm việc hiện tại, loại bỏ phần nền thừa xung quanh.
+
+Trong phần mềm gõ tiếng Việt UniKey, chế độ "Tự động khôi phục phím với từ sai" có tác dụng gì?
+A. Tự động xóa toàn bộ văn bản khi gõ sai chính tả
+*B. Tự động trả lại chuỗi ký tự gốc tiếng Anh nếu người dùng gõ một từ không tuân theo quy tắc ghép vần tiếng Việt (ví dụ gõ chữ "word" không bị biến thành "ươrd")
+C. Tự động dịch tiếng Anh sang tiếng Việt
+D. Khóa bàn phím trong 5 phút
+> Tính năng này rất hữu ích khi soạn thảo văn bản có xen lẫn thuật ngữ tiếng Anh theo kiểu gõ Telex.
+
+Trong Microsoft Word, phím tắt Ctrl + Backspace và Ctrl + Delete có tác dụng gì khác so với phím Backspace và Delete thông thường?
+A. Xóa toàn bộ trang văn bản hiện tại
+*B. Ctrl + Backspace xóa trọn vẹn một từ bên trái con trỏ; Ctrl + Delete xóa trọn vẹn một từ bên phải con trỏ
+C. Chỉ xóa các dấu câu trong đoạn
+D. Khôi phục lại từ vừa xóa
+> Kết hợp phím Ctrl giúp mở rộng phạm vi xóa từ từng ký tự sang từng từ hoàn chỉnh, tăng tốc độ biên tập văn bản.
+
+Trong Microsoft Word, để mở hộp thoại định dạng phông chữ chi tiết (Font Dialog Box) nhằm thiết lập giãn khoảng cách giữa các ký tự (Character Spacing) hoặc hiệu ứng chữ nâng cao, ta nhấn tổ hợp phím nào?
+*A. Ctrl + D
+B. Ctrl + M
+C. Ctrl + K
+D. Ctrl + L
+> Ctrl + D mở hộp thoại Font đầy đủ các tùy chọn kiểu chữ, hiệu ứng (Strikethrough, Small caps) và tab Advanced chỉnh giãn chữ.
+
+Tổ hợp phím tắt nào trong Microsoft Word dùng để thụt lề trái cho cả đoạn văn bản sang bên phải một khoảng cách chuẩn (Increase Indent)?
+*A. Ctrl + M
+B. Ctrl + T
+C. Ctrl + Q
+D. Ctrl + J
+> Ctrl + M đẩy lề trái của đoạn văn bản vào sâu bên trong (Ctrl + Shift + M để giảm thụt lề trở lại).
+
+Trong Microsoft Word, chức năng "Header & Footer" có tùy chọn "Different First Page" dùng để làm gì?
+A. Xóa toàn bộ nội dung của trang đầu tiên
+*B. Thiết lập tiêu đề đầu trang và chân trang của trang đầu tiên (thường là trang bìa) khác với các trang nội dung phía sau (ví dụ ẩn số trang ở trang bìa)
+C. Đổi màu nền trang đầu tiên sang màu đen
+D. Chuyển trang đầu tiên xuống cuối tài liệu
+> Tích chọn Different First Page giúp trang bìa không bị hiển thị số trang số 1 hay tiêu đề đầu trang gây mất thẩm mỹ.
+
+Khi chèn một hình ảnh (Picture) vào văn bản Word, tùy chọn bố trí văn bản (Wrap Text) nào cho phép hình ảnh nằm chìm hẳn xuống phía dưới lớp chữ viết?
+A. In Line with Text
+B. Square
+*C. Behind Text
+D. In Front of Text
+> Behind Text đặt hình ảnh làm lớp nền phía sau văn bản, ngược lại In Front of Text đặt hình ảnh đè lên trên mặt chữ.
+
+Trong Microsoft Word, công cụ "Footnote" (Chú thích cuối trang, phím tắt Alt + Ctrl + F) trong thẻ References dùng để làm gì?
+A. Tạo mục lục hình ảnh
+*B. Chèn ghi chú giải thích thuật ngữ hoặc trích dẫn nguồn tài liệu ngay ở phần chân của trang hiện tại
+C. Đánh số thứ tự các chương
+D. Chèn chữ ký số
+> Footnote đặt ký hiệu tham chiếu nhỏ ở trên dòng chữ và hiển thị nội dung giải thích tương ứng ở đáy trang giấy đó.
+
+Trong Microsoft Word, để bảo vệ tài liệu bằng mật khẩu ngăn không cho người khác mở xem nội dung nếu không có mật khẩu, ta thực hiện thao tác nào?
+A. View -> Read Mode
+*B. File -> Info -> Protect Document -> Encrypt with Password
+C. Review -> Spelling & Grammar
+D. Insert -> Bookmark
+> Encrypt with Password mã hóa tệp Word bằng mật khẩu bảo vệ trước khi mở tài liệu.
+
+Trong Microsoft Excel, khi một ô chứa giá trị số nhưng được định dạng hiển thị dưới dạng phần trăm (%) bằng nút Percent Style trên thẻ Home, giá trị 0.25 sẽ hiển thị thành gì?
+A. 0.25%
+B. 2.5%
+*C. 25%
+D. 250%
+> Định dạng Percentage nhân giá trị số thực trong ô với 100 và gắn thêm ký hiệu % (0.25 x 100% = 25%).
+
+Trong Microsoft Excel, công thức =MOD(17, 5) trả về kết quả là bao nhiêu?
+A. 3
+*B. 2
+C. 3.4
+D. 12
+> Hàm MOD(number, divisor) trả về số dư của phép chia nguyên: 17 chia cho 5 được thương là 3 và dư 2.
+
+Trong Excel, hàm INT(7.8) trả về kết quả nào?
+A. 8
+*B. 7
+C. 7.8
+D. 0.8
+> Hàm INT làm tròn một số xuống số nguyên gần nhất nhỏ hơn hoặc bằng chính nó, do đó INT(7.8) = 7.
+
+Trong Microsoft Excel, công thức =OR(5>10, 8=8, 3<1) trả về kết quả gì?
+*A. TRUE
+B. FALSE
+C. 8
+D. Lỗi #VALUE!
+> Hàm logic OR trả về TRUE chỉ cần có ít nhất một biểu thức điều kiện bên trong đúng (ở đây 8=8 là đúng).
+
+Trong Excel, để đếm số lượng các ô thỏa mãn ĐỒNG THỜI nhiều điều kiện khác nhau (ví dụ: đếm số sinh viên Nữ có điểm thi >= 8), ta sử dụng hàm nào?
+A. COUNTIF
+*B. COUNTIFS
+C. SUMIFS
+D. DCOUNT
+> Hàm COUNTIFS(criteria_range1, criteria1, criteria_range2, criteria2, ...) hỗ trợ kiểm tra và đếm theo nhiều cặp điều kiện kết hợp.
+
+Khi sử dụng chức năng "Text to Columns" trong thẻ Data của Microsoft Excel, người dùng có thể thực hiện công việc gì?
+A. Chuyển đổi chữ thường thành chữ in hoa
+*B. Tách nội dung văn bản trong một cột (ví dụ cột Họ và tên đầy đủ) thành nhiều cột riêng biệt (cột Họ đệm và cột Tên) dựa trên ký tự phân cách (như dấu cách, dấu phẩy)
+C. Gộp nhiều trang tính thành một trang tính
+D. Vẽ biểu đồ đường xu hướng
+> Text to Columns chia nhỏ dữ liệu chuỗi từ một cột sang nhiều cột liền kề một cách nhanh chóng.
+
+Trong Microsoft Excel, công cụ "Remove Duplicates" trong thẻ Data dùng để làm gì?
+A. Sắp xếp dữ liệu theo thứ tự giảm dần
+*B. Tìm và xóa bỏ các hàng dữ liệu bị trùng lặp hoàn toàn để giữ lại danh sách các bản ghi duy nhất
+C. Ẩn các cột không chứa dữ liệu
+D. Sao chép bảng tính sang tệp mới
+> Remove Duplicates làm sạch dữ liệu bảng bằng cách loại bỏ các dòng lặp lại dư thừa.
+
+Để thiết lập vùng in (chỉ in một phần bảng tính được chọn thay vì in toàn bộ trang tính) trong Microsoft Excel, ta chọn vùng dữ liệu rồi vào thẻ Page Layout -> Print Area và chọn lệnh nào?
+*A. Set Print Area
+B. Clear Print Area
+C. Page Setup
+D. Print Titles
+> Set Print Area cố định phạm vi vùng dữ liệu được phép xuất ra máy in.
+
+Trong Microsoft PowerPoint, khi muốn chèn số thứ tự trang slide (Slide Number) và ngày tháng tự động vào chân các trang chiếu, ta vào thẻ Insert -> nhóm Text và chọn nút lệnh nào?
+A. WordArt
+*B. Header & Footer
+C. SmartArt
+D. Action
+> Hộp thoại Header and Footer trong PowerPoint cho phép bật hiển thị Date and time, Slide number và Footer trên các slide (có tùy chọn Don't show on title slide).
+
+Trong PowerPoint, tính năng "Rehearse Timings" (Tập dượt thời gian) trên thẻ Slide Show có công dụng gì?
+A. Chèn video từ máy tính vào slide
+*B. Ghi lại chính xác khoảng thời gian người thuyết trình trình bày từng trang slide để kiểm soát tổng thời lượng bài nói và có thể lưu thời gian đó làm mốc chuyển slide tự động
+C. Đổi phông chữ cho toàn bộ bài trình chiếu
+D. Nén dung lượng bài thuyết trình
+> Rehearse Timings hiển thị đồng hồ đếm thời gian từng slide và tổng thời gian toàn bài giúp diễn giả căn chỉnh nhịp độ thuyết trình chuẩn xác.
+
+Để đóng gói toàn bộ bài trình chiếu PowerPoint kèm theo tất cả các tệp âm thanh, video nhúng và phông chữ liên quan sang một thư mục hoặc USB để mang đi trình chiếu trên máy tính khác mà không lo mất liên kết hay lỗi font, ta sử dụng tính năng nào?
+A. File -> Print
+*B. File -> Export -> Package Presentation for CD (hoặc nhúng phông chữ Embed fonts khi lưu)
+C. View -> Slide Sorter
+D. Review -> Check Accessibility
+> Đóng gói bài trình chiếu (hoặc nhúng font trong Save Options) đảm bảo mọi thành phần đa phương tiện và phông chữ hoạt động ổn định trên máy tính lạ.
+
+Trong PowerPoint, chế độ hiển thị "Notes Page" trong thẻ View dùng để làm gì?
+A. Xem toàn bộ slide dưới dạng lưới thu nhỏ
+*B. Hiển thị từng trang slide ở nửa trên kèm khung soạn thảo ghi chú chi tiết của diễn giả ở nửa dưới để biên tập hoặc in tài liệu phát tay cho người thuyết trình
+C. Bắt đầu trình chiếu toàn màn hình
+D. Chỉnh sửa bố cục gốc Slide Master
+> Notes Page thuận tiện cho việc soạn thảo kịch bản lời thoại chi tiết cho từng trang slide.
+
+Trong hệ thống tên miền Internet, máy chủ DNS thực hiện quá trình phân giải tên miền nào sau đây?
+A. Chuyển đổi mật khẩu thành mã PIN
+*B. Chuyển đổi tên miền dạng ký tự (ví dụ: www.vietnamnet.vn) thành địa chỉ IP dạng số (ví dụ: 203.162.x.x) để các thiết bị mạng định tuyến và kết nối được với nhau
+C. Chuyển đổi tệp Word sang tệp Excel
+D. Nén hình ảnh trước khi tải lên web
+> Con người dễ nhớ tên miền bằng chữ, còn thiết bị mạng giao tiếp bằng địa chỉ IP số; DNS làm cầu nối phiên dịch giữa hai dạng địa chỉ này.
+
+Giao thức truyền thư điện tử tiêu chuẩn chuyên dùng để GỬI email đi từ máy khách tới máy chủ thư (Mail Server) là giao thức nào?
+A. POP3
+B. IMAP
+*C. SMTP (Simple Mail Transfer Protocol)
+D. FTP
+> SMTP đảm nhiệm việc gửi và chuyển tiếp thư đi, trong khi POP3 và IMAP là các giao thức dùng để nhận và đồng bộ thư về thiết bị người dùng.
+
+Sự khác biệt cơ bản giữa giao thức nhận thư IMAP và POP3 là gì?
+A. IMAP không thể nhận được tệp đính kèm
+*B. IMAP đồng bộ hóa trực tiếp hộp thư trên máy chủ (thay đổi trạng thái đã đọc, xóa thư trên một thiết bị sẽ cập nhật trên mọi thiết bị khác), còn POP3 thường tải thư về máy cục bộ và có thể xóa bản gốc trên máy chủ
+C. POP3 chỉ hoạt động trên điện thoại di động
+D. IMAP không cần kết nối mạng Internet
+> IMAP phù hợp với người dùng kiểm tra email trên nhiều thiết bị (laptop, điện thoại, máy tính bảng) nhờ khả năng đồng bộ hai chiều.
+
+Trong thanh địa chỉ của trình duyệt web, thành phần nằm sau dấu hỏi chấm `?` (ví dụ: `https://example.com/search?q=tinhoc&page=1`) được gọi là gì?
+A. Giao thức bảo mật
+*B. Chuỗi tham số truy vấn (Query String) truyền dữ liệu tìm kiếm hoặc bộ lọc tới máy chủ web
+C. Tên miền cấp cao nhất
+D. Địa chỉ MAC của máy chủ
+> Query String chứa các cặp khóa=giá trị (ngăn cách bởi dấu `&`) gửi thông tin yêu cầu cụ thể từ trình duyệt lên máy chủ xử lý.
+
+Khi sử dụng trình duyệt web, tệp bộ nhớ đệm (Browser Cache) lưu trữ tạm thời các thành phần tĩnh của trang web (như hình ảnh, biểu tượng, mã CSS) trên ổ cứng nhằm mục đích gì?
+A. Đánh cắp mật khẩu ngân hàng của người dùng
+*B. Tăng tốc độ tải trang và tiết kiệm băng thông mạng khi người dùng truy cập lại trang web đó trong những lần tiếp theo
+C. Xóa sạch lịch sử duyệt web tự động
+D. Ngăn chặn tất cả các email rác
+> Cache giúp trình duyệt không phải tải lại từ đầu các tài nguyên hình ảnh đã có sẵn trên máy, rút ngắn đáng kể thời gian mở trang.
+
+Trong tìm kiếm trên Google, toán tử `define:` (ví dụ: `define:phishing`) có chức năng gì?
+A. Tìm các hình ảnh vẽ tay
+*B. Tra cứu nhanh định nghĩa, giải thích ý nghĩa thuật ngữ hoặc từ vựng từ các nguồn từ điển uy tín
+C. Tìm kiếm giá bán sản phẩm
+D. Dịch văn bản sang tiếng Nhật
+> Toán tử `define:` hiển thị ngay khung định nghĩa khái niệm của từ khóa ngay trên đầu trang kết quả tìm kiếm.
+
+Rủi ro bảo mật lớn nhất khi người dùng nhấn vào các đường dẫn rút gọn không rõ nguồn gốc (ví dụ: bit.ly/..., tinyurl.com/...) được gửi qua tin nhắn hoặc email lạ là gì?
+A. Làm hỏng bàn phím máy tính
+*B. Đường dẫn rút gọn che giấu địa chỉ trang web đích thực sự, có thể dẫn người dùng tới trang web giả mạo (Phishing) hoặc tự động tải mã độc về máy
+C. Làm tăng dung lượng bộ nhớ RAM
+D. Tự động nâng cấp hệ điều hành
+> Kẻ gian thường dùng dịch vụ rút gọn link để ngụy trang URL độc hại nhằm đánh lừa cảnh giác của người dùng.
+
+Chữ ký số (Digital Signature) gắn trong giao dịch điện tử hoặc văn bản điện tử hợp pháp đảm bảo các yếu tố bảo mật nào?
+A. Chỉ giúp văn bản có màu sắc đẹp hơn
+*B. Xác thực danh tính chính xác của người ký, đảm bảo tính toàn vẹn dữ liệu (văn bản không bị sửa đổi sau khi ký) và tính chống chối bỏ
+C. Tăng tốc độ in ấn của máy in laser
+D. Tự động dịch văn bản ra nhiều thứ tiếng
+> Chữ ký số sử dụng công nghệ mã hóa khóa công khai (PKI), có giá trị pháp lý tương đương chữ ký tay và con dấu trong giao dịch điện tử.
+
+Khi sao lưu dữ liệu quan trọng lên dịch vụ lưu trữ đám mây (như Google Drive, OneDrive), biện pháp nào giúp tăng cường bảo mật tối đa cho tài khoản lưu trữ đó?
+A. Chia sẻ liên kết công khai (Anyone with the link) cho tất cả mọi người trên Internet
+*B. Sử dụng mật khẩu mạnh duy nhất, kích hoạt xác thực hai yếu tố (2FA) và chỉ cấp quyền truy cập (Xem/Chỉnh sửa) cho đúng địa chỉ email người cần chia sẻ
+C. Đặt tên tệp bằng mật khẩu đăng nhập
+D. Đăng nhập tài khoản trên mọi máy tính công cộng mà không đăng xuất
+> Kết hợp xác thực hai yếu tố (2FA) và phân quyền truy cập chặt chẽ (Restricted) bảo vệ kho dữ liệu đám mây an toàn trước nguy cơ rò rỉ.

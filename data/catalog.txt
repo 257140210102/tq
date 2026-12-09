@@ -1,0 +1,7 @@
+# Danh mục đề thi. Mỗi dòng: Môn | Chủ đề | Tên đề | Đường dẫn file TXT (tương đối) | Thời gian (phút, 0 = không giới hạn)
+Tin học | Công Nghệ Số | Đề 01 | data/tin-hoc/CNS/de01.txt | 45
+Tin học | Công Nghệ Số | Đề 02 | data/tin-hoc/CNS/de02.txt | 45
+Tin học | Công Nghệ Số | Đề 03 | data/tin-hoc/CNS/de03.txt | 45
+Tin học | Công Nghệ Số | Đề 04 | data/tin-hoc/CNS/de04.txt | 45
+Tin học | Công Nghệ Số | Đề 05 | data/tin-hoc/CNS/de05.txt | 45
+Tin học | Công Nghệ Số | Đề 06 | data/tin-hoc/CNS/de06.txt | 45

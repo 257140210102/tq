@@ -1,0 +1,317 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+Trong hệ thống máy tính, 1 Gigabyte (GB) tương đương với bao nhiêu Megabyte (MB)?
+A. 1000 MB
+*B. 1024 MB
+C. 1024 KB
+D. 8192 MB
+> Theo hệ nhị phân cơ số 2, 1 GB = 2^10 MB = 1024 MB.
+
+Các thanh ghi (Registers) nằm bên trong bộ vi xử lý CPU có chức năng chính là gì?
+A. Lưu trữ toàn bộ hệ điều hành và phần mềm ứng dụng của người dùng
+*B. Lưu trữ tạm thời các lệnh, địa chỉ và dữ liệu đang được CPU trực tiếp xử lý với tốc độ nhanh nhất
+C. Kết nối màn hình với thùng máy tính
+D. Chuyển đổi dòng điện xoay chiều thành điện một chiều
+> Thanh ghi là vùng nhớ siêu nhỏ nhưng có tốc độ truy xuất nhanh nhất trong máy tính, nằm ngay trong lõi CPU để phục vụ tính toán tức thì.
+
+Loại bộ nhớ nào trên bo mạch chủ lưu trữ chương trình BIOS giúp kiểm tra các thiết bị phần cứng (POST) khi mới bật nguồn máy tính?
+A. Bộ nhớ RAM
+*B. Bộ nhớ ROM
+C. Ổ đĩa thể rắn SSD
+D. Đĩa quang DVD
+> ROM-BIOS chứa mã lệnh khởi động cơ bản do nhà sản xuất nạp sẵn, không bị mất đi khi ngắt nguồn điện.
+
+Đơn vị đo độ phân giải của màn hình máy tính hoặc hình ảnh kỹ thuật số thường được tính bằng gì?
+A. Gigahertz (GHz)
+B. Vòng/phút (rpm)
+*C. Điểm ảnh (Pixel, ví dụ: 1920 x 1080)
+D. Bit trên giây (bps)
+> Độ phân giải hiển thị đo số lượng điểm ảnh (Pixel) theo chiều ngang và chiều dọc của màn hình.
+
+Loại máy in nào sử dụng tia laser quét lên trống từ để hút mực bột và ép nhiệt lên giấy, cho tốc độ in nhanh và bản in sắc nét?
+A. Máy in kim (Dot Matrix)
+B. Máy in phun (Inkjet)
+*C. Máy in laser (Laser Printer)
+D. Máy in nhiệt
+> Máy in laser dùng mực khô (toner) và trống từ, rất phổ biến trong văn phòng nhờ tốc độ cao và chi phí bản in thấp.
+
+Cổng kết nối vật lý nào trước đây thường dùng để truyền tín hiệu hình ảnh tương tự (Analog) từ máy tính ra màn hình hoặc máy chiếu với đầu cắm 15 chân màu xanh dương?
+*A. Cổng VGA
+B. Cổng HDMI
+C. Cổng RJ45
+D. Cổng USB 3.0
+> Cổng VGA (Video Graphics Array) chỉ truyền tín hiệu hình ảnh analog và không truyền được âm thanh như HDMI.
+
+Mạng cục bộ không dây sử dụng sóng vô tuyến để kết nối các thiết bị trong phạm vi gia đình, văn phòng hoặc quán cà phê được gọi là gì?
+A. WAN
+*B. WLAN (Wi-Fi)
+C. MAN
+D. VPN
+> WLAN (Wireless Local Area Network) sử dụng công nghệ Wi-Fi để kết nối mạng cục bộ không cần dây cáp.
+
+Thiết bị mạng nào có chức năng định tuyến, chuyển tiếp các gói dữ liệu giữa các mạng khác nhau và kết nối mạng nội bộ (LAN) ra mạng Internet?
+A. Hub
+*B. Router (Bộ định tuyến)
+C. Card âm thanh
+D. Bộ lưu điện UPS
+> Router định tuyến đường đi tối ưu cho các gói tin IP giữa mạng cục bộ và mạng diện rộng Internet.
+
+Điểm khác biệt chính của phần mềm miền công cộng (Public Domain Software) so với các loại phần mềm khác là gì?
+A. Bắt buộc phải trả phí bản quyền hàng tháng
+*B. Không có bản quyền (hoặc tác giả đã từ bỏ quyền sở hữu), bất kỳ ai cũng có thể tự do sử dụng, sao chép và sửa đổi miễn phí
+C. Chỉ chạy được trên máy chủ của chính phủ
+D. Giới hạn thời gian dùng thử tối đa 7 ngày
+> Public Domain Software là tài sản chung công cộng, không bị ràng buộc bởi các hạn chế bản quyền thông thường.
+
+Phần mềm độc hại mã hóa tống tiền (Ransomware) gây hậu quả gì khi xâm nhập vào máy tính?
+A. Chỉ hiển thị các cửa sổ quảng cáo mua sắm
+*B. Mã hóa toàn bộ dữ liệu trên máy tính khiến người dùng không thể mở được và đòi tiền chuộc để cấp khóa giải mã
+C. Tự động sao lưu dữ liệu lên đám mây miễn phí
+D. Tăng tốc độ quạt tản nhiệt của CPU
+> Ransomware khóa chặt các tệp tin cá nhân/doanh nghiệp bằng thuật toán mã hóa mạnh nhằm tống tiền nạn nhân.
+
+Theo nguyên tắc bảo vệ sức khỏe khi làm việc với máy tính (công thái học), người dùng nên nghỉ giải lao mắt sau mỗi khoảng thời gian làm việc liên tục bao lâu?
+A. Sau mỗi 4 giờ làm việc liên tục
+*B. Sau mỗi 20 đến 30 phút (áp dụng quy tắc 20-20-20: nhìn xa 20 feet trong 20 giây)
+C. Chỉ nghỉ khi mắt bị đau nhức dữ dội
+D. Sau mỗi 8 giờ làm việc
+> Nghỉ ngắn định kỳ giúp mắt thư giãn điều tiết và giảm nguy cơ mỏi mắt kỹ thuật số.
+
+Trên hệ điều hành Windows, thanh nằm ngang ở cạnh dưới cùng màn hình chứa nút Start, biểu tượng các ứng dụng đang chạy và khay hệ thống (đồng hồ, âm lượng, mạng) được gọi là gì?
+A. Title Bar
+*B. Taskbar (Thanh tác vụ)
+C. Status Bar
+D. Address Bar
+> Taskbar là thanh công cụ chính của màn hình nền Windows giúp khởi chạy ứng dụng và quản lý các cửa sổ đang mở.
+
+Trên Windows, một biểu tượng có dấu mũi tên nhỏ cong lên ở góc dưới bên trái cho biết đối tượng đó là gì?
+A. Một tập tin hệ thống bị lỗi
+*B. Một lối tắt (Shortcut) trỏ đến chương trình, tệp tin hoặc thư mục gốc
+C. Một tệp tin đã bị nén
+D. Một thư mục đang được chia sẻ qua mạng
+> Shortcut chỉ là liên kết trỏ tới vị trí thực của đối tượng; xóa Shortcut không làm mất tệp tin hay chương trình gốc.
+
+Tổ hợp phím tắt nào trên hệ điều hành Windows dùng để mở hộp thoại Run?
+A. Windows + E
+B. Windows + D
+*C. Windows + R
+D. Windows + I
+> Windows + R mở cửa sổ Run cho phép nhập nhanh tên lệnh hệ thống hoặc đường dẫn chương trình.
+
+Khi sử dụng chức năng tìm kiếm của Windows Explorer, từ khóa "DeThi??.docx" sẽ khớp với tên tệp nào dưới đây?
+A. DeThi1.docx
+*B. DeThi01.docx
+C. DeThi_CuoiKy.docx
+D. DeThi.docx
+> Hai dấu hỏi chấm (??) đại diện cho chính xác 2 ký tự bất kỳ đứng sau chữ "DeThi", nên khớp với "DeThi01.docx".
+
+Trên Windows, để nén nhiều tệp tin và thư mục thành một tệp lưu trữ duy nhất (ví dụ đuôi .zip) bằng công cụ tích hợp sẵn, ta chọn các đối tượng rồi nhấn chuột phải và chọn mục nào?
+A. Rename
+*B. Send to -> Compressed (zipped) folder (hoặc Compress to ZIP file)
+C. Properties
+D. Create shortcut
+> Tính năng nén ZIP tích hợp trong Windows giúp gom gọn nhiều tệp và giảm dung lượng trước khi gửi qua email.
+
+Khi gõ tiếng Việt theo kiểu Telex trong phần mềm UniKey, chuỗi phím nào tạo ra từ "trường"?
+A. truong2
+*B. truwowngf (hoặc truongwf)
+C. truo7ng2
+D. truongw2
+> Trong kiểu gõ Telex, phím "w" tạo dấu móc cho chữ ư, ơ (hoặc gõ tắt "uo" + "w" thành "ươ") và phím "f" tạo dấu huyền.
+
+Trong Microsoft Windows, công cụ Disk Cleanup có chức năng gì?
+A. Phân chia lại dung lượng các phân vùng ổ đĩa
+*B. Quét và dọn dẹp các tệp tin tạm, tệp rác trong thùng rác và bộ nhớ đệm để giải phóng dung lượng ổ cứng
+C. Gỡ bỏ hoàn toàn hệ điều hành Windows
+D. Kiểm tra tốc độ kết nối Internet
+> Disk Cleanup giúp loại bỏ an toàn các tệp dư thừa không còn cần thiết để tối ưu dung lượng lưu trữ.
+
+Trong Microsoft Word, phím Home và phím End trên bàn phím có chức năng gì khi đang soạn thảo văn bản?
+*A. Phím Home đưa con trỏ về đầu dòng hiện tại; phím End đưa con trỏ về cuối dòng hiện tại
+B. Phím Home đưa con trỏ lên đầu văn bản; phím End đưa con trỏ xuống cuối văn bản
+C. Phím Home xóa ký tự bên trái; phím End xóa ký tự bên phải
+D. Hai phím dùng để chuyển sang trang trước và trang sau
+> Phím Home và End di chuyển nhanh con trỏ tới hai đầu của dòng văn bản hiện hành (muốn về đầu/cuối toàn văn bản phải kết hợp thêm phím Ctrl).
+
+Trong Microsoft Word, tổ hợp phím nào dùng để bật/tắt định dạng chữ gạch chân (Underline) cho vùng văn bản đang chọn?
+A. Ctrl + B
+B. Ctrl + I
+*C. Ctrl + U
+D. Ctrl + D
+> Trong Word: Ctrl + B (Bold - in đậm), Ctrl + I (Italic - in nghiêng) và Ctrl + U (Underline - gạch chân).
+
+Để thay đổi khoảng cách thụt lề đầu dòng (First Line Indent) hoặc lề trái/phải của đoạn văn bản một cách trực quan bằng chuột trong Word, ta sử dụng công cụ nào?
+A. Thanh trạng thái (Status Bar)
+*B. Thanh thước kẻ ngang (Horizontal Ruler)
+C. Thanh cuộn dọc (Vertical Scrollbar)
+D. Thanh tiêu đề (Title Bar)
+> Các con trượt hình đồng hồ cát trên thanh thước ngang (Ruler) cho phép kéo thả chính xác vị trí thụt đầu dòng và lề đoạn văn.
+
+Trong Microsoft Word, tổ hợp phím Shift + Enter khác với phím Enter thông thường ở điểm nào?
+A. Shift + Enter tạo một trang mới hoàn toàn
+*B. Shift + Enter tạo ngắt dòng mềm (xuống dòng nhưng vẫn nằm trong cùng một đoạn văn bản), còn Enter tạo một đoạn văn bản mới
+C. Shift + Enter xóa dòng hiện tại
+D. Không có sự khác biệt nào giữa hai thao tác
+> Ngắt dòng mềm (Line Break) bằng Shift + Enter giúp xuống dòng mà không kích hoạt khoảng cách giãn đoạn (Spacing Before/After) hay tạo dấu đầu dòng (Bullet) mới.
+
+Trong Microsoft Word, công cụ Watermark nằm trong thẻ nào trên thanh Ribbon?
+A. Home
+B. Insert
+*C. Design
+D. Mailings
+> Chức năng Watermark (chèn chữ hoặc hình ảnh mờ làm nền phía sau văn bản, ví dụ chữ "BẢN NHÁP") nằm trong nhóm Page Background của thẻ Design.
+
+Để chèn một công thức toán học phức tạp (như phân số, tích phân, căn bậc hai) vào văn bản Word, ta vào thẻ Insert và chọn công cụ nào?
+A. Symbol
+*B. Equation
+C. WordArt
+D. SmartArt
+> Công cụ Equation (thẻ Insert -> nhóm Symbols) cung cấp khung soạn thảo và đầy đủ ký hiệu cấu trúc toán học chuyên nghiệp.
+
+Khi lưu một tài liệu Word dưới dạng tệp PDF để chống chỉnh sửa nội dung và giữ nguyên định dạng khi gửi đi in ấn, ta vào thẻ File -> Save As và chọn định dạng nào trong mục Save as type?
+A. Plain Text (*.txt)
+*B. PDF (*.pdf)
+C. Rich Text Format (*.rtf)
+D. Web Page (*.htm)
+> Xuất tệp sang định dạng PDF (*.pdf) đảm bảo bố cục, phông chữ hiển thị đồng nhất trên mọi thiết bị.
+
+Trong Microsoft Excel, công thức =SUM(5, 10, 15) trả về kết quả là bao nhiêu?
+A. 10
+B. 15
+*C. 30
+D. 50
+> Hàm SUM tính tổng tất cả các số được truyền vào: 5 + 10 + 15 = 30.
+
+Trong Excel, nếu tại ô D1 nhập công thức =A1+$B$1 và sao chép công thức này xuống ô D2, công thức tại ô D2 sẽ tự động biến đổi thành gì?
+A. =A1+$B$1
+*B. =A2+$B$1
+C. =A2+$B$2
+D. =B2+$C$1
+> Địa chỉ tương đối A1 tự động tăng hàng thành A2 khi kéo xuống dưới, còn địa chỉ tuyệt đối $B$1 được khóa cứng nên giữ nguyên.
+
+Trong Microsoft Excel, hàm COUNT(value1, [value2], ...) thực hiện chức năng gì?
+*A. Đếm số lượng các ô có chứa dữ liệu kiểu số (và ngày tháng) trong vùng được chọn
+B. Đếm tất cả các ô có chứa chữ cái
+C. Đếm số ô rỗng trong bảng tính
+D. Tính tổng các số chẵn
+> Hàm COUNT chỉ đếm các ô chứa giá trị số học (bao gồm cả ngày giờ vì Excel lưu ngày giờ dưới dạng số), bỏ qua ô chữ và ô rỗng.
+
+Trong Excel, hàm RIGHT("Tin hoc 2026", 4) trả về kết quả nào?
+A. Tin 
+B. hoc 
+*C. 2026
+D. 2026 
+> Hàm RIGHT(text, num_chars) lấy 4 ký tự tính từ bên phải sang của chuỗi "Tin hoc 2026", cho kết quả là "2026".
+
+Lỗi #REF! xuất hiện trong ô tính Excel khi nào?
+A. Chia một số cho 0
+*B. Công thức tham chiếu đến một ô hoặc vùng ô không còn tồn tại (ví dụ do người dùng đã xóa hàng hoặc cột chứa ô đó)
+C. Viết sai tên hàm
+D. Nhập số âm vào hàm căn bậc hai
+> #REF! (Reference Error) xảy ra khi tọa độ tham chiếu trong công thức bị mất hiệu lực do thao tác xóa dòng/cột.
+
+Để gộp nhiều ô liền kề thành một ô lớn và căn giữa nội dung tiêu đề bảng trong Microsoft Excel, ta sử dụng nút lệnh nào trên thẻ Home?
+A. Wrap Text
+*B. Merge & Center
+C. Format Painter
+D. AutoSum
+> Merge & Center hợp nhất các ô đang chọn thành một ô duy nhất và tự động căn nội dung ra chính giữa theo chiều ngang.
+
+Tính năng AutoFilter (Bộ lọc tự động) trong thẻ Data của Microsoft Excel dùng để làm gì?
+A. Tự động tính tổng các cột số
+*B. Lọc và chỉ hiển thị những dòng dữ liệu thỏa mãn tiêu chí lựa chọn, tạm ẩn các dòng còn lại
+C. Kiểm tra lỗi chính tả toàn bộ trang tính
+D. Chuyển đổi chữ thường thành chữ in hoa
+> Filter gắn các nút mũi tên xổ xuống ở tiêu đề cột giúp lọc nhanh dữ liệu theo giá trị, màu sắc hoặc điều kiện số/chữ.
+
+Trong Microsoft Excel, khi vẽ biểu đồ (Chart) để biểu diễn tỷ trọng phần trăm của từng thành phần đóng góp trong một tổng thể duy nhất, loại biểu đồ nào là phù hợp và trực quan nhất?
+A. Biểu đồ đường (Line Chart)
+*B. Biểu đồ tròn (Pie Chart)
+C. Biểu đồ phân tán (Scatter Chart)
+D. Biểu đồ chứng khoán (Stock Chart)
+> Biểu đồ tròn (Pie Chart) thể hiện rõ ràng cơ cấu phần trăm của các phần tử cấu thành nên tổng thể 100%.
+
+Trong Microsoft PowerPoint, phím chức năng Esc có tác dụng gì khi đang ở chế độ trình chiếu toàn màn hình (Slide Show)?
+A. Chuyển sang trang slide tiếp theo
+B. Quay lại trang slide đầu tiên
+*C. Thoát khỏi chế độ trình chiếu để quay về màn hình soạn thảo
+D. Tạm dừng hiệu ứng âm thanh
+> Nhấn phím Esc kết thúc ngay phiên trình chiếu toàn màn hình và trở về giao diện thiết kế Normal.
+
+Để nhân đôi nhanh một trang slide đang chọn trong khung danh sách slide bên trái của PowerPoint, ta nhấn tổ hợp phím nào?
+A. Ctrl + M
+*B. Ctrl + D
+C. Ctrl + E
+D. Ctrl + J
+> Ctrl + D (Duplicate) tạo một bản sao y hệt trang slide (hoặc đối tượng) đang được chọn.
+
+Trong PowerPoint, tính năng Presenter View (Dạng xem của diễn giả) mang lại lợi ích gì khi thuyết trình bằng máy chiếu?
+A. Tự động đọc văn bản trên slide bằng giọng nói
+*B. Hiển thị slide hiện tại cho khán giả trên máy chiếu, đồng thời hiển thị slide kế tiếp, đồng hồ đếm thời gian và phần ghi chú (Notes) riêng trên màn hình máy tính của người thuyết trình
+C. Chuyển toàn bộ bài trình chiếu sang chế độ đen trắng
+D. Khóa bàn phím không cho người khác bấm chuột
+> Presenter View hỗ trợ diễn giả kiểm soát thời gian, xem trước slide sắp tới và đọc ghi chú nhắc ý mà khán giả không nhìn thấy.
+
+Để căn chỉnh thẳng hàng (trái, giữa, phải, trên, dưới) hoặc phân bố khoảng cách đều nhau giữa nhiều hình khối (Shapes) trên một slide PowerPoint, ta sử dụng công cụ nào?
+A. Group
+*B. Align
+C. Rotate
+D. Crop
+> Công cụ Align (trong thẻ Picture Format / Shape Format hoặc Home -> Arrange) giúp căn hàng và giãn đều khoảng cách các đối tượng chính xác.
+
+Trong thuật ngữ mạng Internet, chữ viết tắt WWW là gì?
+A. World Wide Wireless
+*B. World Wide Web
+C. Web Wide Window
+D. Wide World Work
+> WWW (World Wide Web) là không gian thông tin toàn cầu chứa các tài liệu siêu văn bản liên kết với nhau được truy cập qua Internet.
+
+Đâu là một ví dụ đúng về địa chỉ IPv4 của một thiết bị trên mạng máy tính?
+A. 192.168.1
+*B. 192.168.1.1
+C. 192.168.1.350
+D. www.192.168.1.1
+> Địa chỉ IPv4 gồm 4 nhóm số thập phân (mỗi nhóm từ 0 đến 255) ngăn cách nhau bởi dấu chấm.
+
+Trong địa chỉ thư điện tử (Email), phần nằm ở phía bên trái ký tự @ được gọi là gì?
+*A. Tên định danh người dùng / Tên hộp thư (Username)
+B. Tên miền máy chủ (Domain name)
+C. Mật khẩu hộp thư
+D. Tiêu đề thư (Subject)
+> Cấu trúc chuẩn của email là Username@DomainName; phần trước dấu @ xác định tài khoản người dùng cụ thể trên máy chủ đó.
+
+Mục đích chính của dòng tiêu đề (Subject) khi soạn thảo một bức thư điện tử chuyên nghiệp là gì?
+A. Nhập danh sách địa chỉ người nhận
+*B. Tóm tắt ngắn gọn, rõ ràng nội dung chính của bức thư để người nhận dễ nắm bắt và phân loại
+C. Đính kèm các tệp tin hình ảnh
+D. Chèn chữ ký tự động ở cuối thư
+> Tiêu đề (Subject) rõ ràng giúp người nhận nhận diện ngay mục đích email và thuận tiện tìm kiếm lại trong hộp thư sau này.
+
+Khi tìm kiếm trên Google, để tìm kiếm thông tin chỉ nằm trong một trang web cụ thể (ví dụ chỉ tìm trên trang của Bộ Giáo dục và Đào tạo moet.gov.vn), ta dùng toán tử nào?
+*A. site:moet.gov.vn
+B. filetype:moet.gov.vn
+C. define:moet.gov.vn
+D. cache:moet.gov.vn
+> Toán tử site: giới hạn phạm vi tìm kiếm của Google gói gọn bên trong tên miền được chỉ định.
+
+Tổ hợp phím nào trên các trình duyệt web phổ biến (Chrome, Edge) dùng để mở một cửa sổ duyệt web ẩn danh mới (Incognito / InPrivate)?
+A. Ctrl + T
+B. Ctrl + N
+*C. Ctrl + Shift + N
+D. Ctrl + Shift + T
+> Ctrl + Shift + N mở cửa sổ ẩn danh giúp trình duyệt không lưu lại lịch sử duyệt web, cookie và dữ liệu biểu mẫu sau khi đóng cửa sổ.
+
+Tổ hợp phím Ctrl + Shift + T trên trình duyệt web có tác dụng gì?
+A. Đóng tất cả các thẻ đang mở
+*B. Mở lại thẻ (tab) vừa mới đóng gần đây nhất
+C. Mở trang cài đặt của trình duyệt
+D. Lưu trang web hiện tại thành tệp PDF
+> Ctrl + Shift + T khôi phục nhanh các tab vừa vô tình tắt nhầm theo thứ tự từ mới nhất đến cũ hơn.
+
+Khi làm việc trên môi trường Internet, chứng chỉ bảo mật SSL/TLS (biểu tượng ổ khóa và tiền tố https:// trên thanh địa chỉ) có ý nghĩa gì?
+A. Trang web hoàn toàn không có quảng cáo
+*B. Dữ liệu trao đổi giữa trình duyệt của người dùng và máy chủ trang web được mã hóa an toàn, chống nghe lén và giả mạo
+C. Trang web cho phép tải phần mềm miễn phí không giới hạn
+D. Máy tính của bạn không bao giờ bị nhiễm virus
+> Giao thức HTTPS với chứng chỉ SSL/TLS mã hóa đường truyền, bảo vệ mật khẩu và thông tin thanh toán khi truyền qua mạng.
+

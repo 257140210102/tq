@@ -1,0 +1,317 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+
+Trong hệ thống số nhị phân của máy tính, 1 Byte có thể biểu diễn tối đa bao nhiêu giá trị trạng thái khác nhau?
+A. 8 giá trị
+B. 64 giá trị
+*C. 256 giá trị
+D. 1024 giá trị
+> Vì 1 Byte gồm 8 bit và mỗi bit nhận 2 giá trị (0 hoặc 1), nên tổng số tổ hợp trạng thái là 2^8 = 256 giá trị (từ 0 đến 255).
+
+Chuẩn mã hóa ký tự quốc tế nào hỗ trợ biểu diễn hầu hết các hệ thống chữ viết trên thế giới (bao gồm cả tiếng Việt có dấu) và khắc phục hoàn toàn hạn chế của bảng mã ASCII?
+A. EBCDIC
+*B. Unicode (UTF-8, UTF-16)
+C. VNI
+D. TCVN3
+> Unicode cung cấp không gian mã hóa khổng lồ cho mọi ngôn ngữ toàn cầu, giúp văn bản hiển thị đồng nhất trên mọi nền tảng.
+
+Trong kiến trúc máy tính hiện đại, thiết bị nào kết nối trực tiếp với bo mạch chủ để xử lý xuất hình ảnh, đồ họa và giảm tải tính toán hình ảnh cho CPU?
+A. Card mạng (NIC)
+*B. Card đồ họa / Bộ xử lý đồ họa (GPU / VGA Card)
+C. Card âm thanh (Sound Card)
+D. Bộ lưu điện (UPS)
+> GPU chuyên trách các phép toán xử lý điểm ảnh, dựng hình 2D/3D và xuất tín hiệu ra màn hình.
+
+Loại đĩa quang nào có dung lượng lưu trữ tiêu chuẩn khoảng 4,7 GB (đối với loại một lớp), lớn hơn gấp nhiều lần so với đĩa CD-ROM (khoảng 700 MB)?
+A. Đĩa mềm Floppy Disk
+*B. Đĩa DVD (Digital Versatile Disc)
+C. Thẻ nhớ microSD
+D. Băng từ Cassette
+> Đĩa DVD sử dụng tia laser có bước sóng ngắn hơn CD nên ghi được mật độ dữ liệu cao hơn, đạt 4,7 GB trên một mặt đơn lớp.
+
+Cổng kết nối đa năng nào có đầu cắm hình bầu dục đối xứng (cắm được cả hai chiều không sợ ngược), hỗ trợ truyền dữ liệu tốc độ cao, xuất hình ảnh và sạc điện công suất lớn?
+A. Cổng PS/2
+B. Cổng VGA
+*C. Cổng USB Type-C (USB-C)
+D. Cổng RJ11
+> Chuẩn USB Type-C khắc phục nhược điểm cắm một chiều của USB Type-A cũ và tích hợp nhiều giao thức truyền tải trong một cổng duy nhất.
+
+Thiết bị ngoại vi nào sau đây cho phép vẽ trực tiếp bằng bút cảm ứng lên bề mặt bảng vẽ để nhập nét vẽ kỹ thuật số vào máy tính?
+A. Máy in kim
+*B. Bảng vẽ điện tử (Graphics Tablet / Digitizer)
+C. Máy chiếu đa năng
+D. Màn hình CRT
+> Bảng vẽ điện tử chuyển đổi chuyển động và lực nhấn của bút cảm ứng thành dữ liệu nét vẽ số, thuộc nhóm thiết bị nhập (Input).
+
+Trong mạng máy tính, thiết bị Switch (Bộ chuyển mạch) hoạt động hiệu quả hơn Hub ở điểm nào?
+A. Switch phát sóng Wi-Fi xa hơn Hub 10 lần
+*B. Switch gửi dữ liệu chính xác đến đúng cổng của thiết bị đích dựa trên địa chỉ MAC thay vì phát tán tràn lan ra tất cả các cổng như Hub
+C. Switch không cần sử dụng nguồn điện
+D. Switch thay thế hoàn toàn nhà cung cấp dịch vụ Internet (ISP)
+> Switch học địa chỉ MAC của từng máy trạm kết nối vào các cổng, giúp giảm xung đột gói tin và tăng băng thông mạng nội bộ.
+
+Mạng riêng ảo VPN (Virtual Private Network) mang lại lợi ích bảo mật gì khi người dùng truy cập Internet qua mạng Wi-Fi công cộng?
+A. Tăng dung lượng ổ cứng máy tính
+*B. Tạo đường hầm kết nối được mã hóa an toàn và ẩn địa chỉ IP thực của người dùng khỏi sự theo dõi trên mạng công cộng
+C. Miễn phí hoàn toàn cước dữ liệu di động 4G/5G
+D. Tự động sửa lỗi phần cứng laptop
+> VPN mã hóa toàn bộ lưu lượng truy cập giữa thiết bị và máy chủ VPN, bảo vệ dữ liệu cá nhân khi dùng Wi-Fi tại quán cà phê, sân bay.
+
+Loại phần mềm nào được thiết kế để quản lý toàn bộ quy trình bán hàng, quản lý kho, kế toán và nhân sự tổng thể trong một doanh nghiệp?
+A. Phần mềm diệt virus
+*B. Phần mềm hoạch định nguồn lực doanh nghiệp (ERP)
+C. Phần mềm nén tệp tin
+D. Trình điều khiển máy in
+> ERP (Enterprise Resource Planning) tích hợp dữ liệu và nghiệp vụ cốt lõi của các phòng ban trên một hệ thống thống nhất.
+
+Phần mềm quảng cáo (Adware) thường biểu hiện như thế nào trên máy tính của người dùng?
+A. Mã hóa toàn bộ ổ cứng và đòi tiền chuộc
+*B. Tự động hiển thị liên tục các cửa sổ quảng cáo (pop-up), chuyển hướng trình duyệt web sang các trang quảng cáo ngoài ý muốn
+C. Xóa sạch hệ điều hành Windows
+D. Nâng cấp miễn phí bản quyền Microsoft Office
+> Adware thường đi kèm trong các bộ cài đặt phần mềm miễn phí không rõ nguồn gốc, gây phiền nhiễu và làm chậm trình duyệt.
+
+Biện pháp bảo vệ môi trường và tiết kiệm điện năng đúng cách khi sử dụng máy tính trong văn phòng là gì?
+A. Để màn hình và thùng máy chạy ở chế độ hiệu năng tối đa suốt 24/24 giờ
+*B. Thiết lập chế độ ngủ (Sleep/Hibernate) khi tạm rời khỏi bàn làm việc, tắt máy hoàn toàn cuối ngày và tái chế mực in, pin đúng quy định
+C. In toàn bộ email và tài liệu nháp ra giấy để đọc
+D. Đặt thùng máy tính sát nguồn nhiệt trực tiếp
+> Sử dụng chế độ tiết kiệm điện năng (Power Options) và hạn chế in ấn lãng phí góp phần bảo vệ môi trường và kéo dài tuổi thọ linh kiện.
+
+Trên hệ điều hành Windows, vùng nằm ở góc ngoài cùng bên phải của thanh Taskbar hiển thị đồng hồ, ngày tháng, biểu tượng loa, mạng và các ứng dụng chạy nền được gọi là gì?
+A. Start Menu
+*B. Khay hệ thống / Vùng thông báo (System Tray / Notification Area)
+C. Thanh tiêu đề (Title Bar)
+D. Thanh địa chỉ (Address Bar)
+> Notification Area (System Tray) cung cấp trạng thái nhanh của hệ thống và thông báo từ các ứng dụng chạy ngầm.
+
+Trên Windows, chế độ ngủ đông (Hibernate) khác với chế độ ngủ (Sleep) ở điểm nào?
+A. Hibernate tắt toàn bộ ứng dụng và không lưu lại phiên làm việc
+*B. Hibernate lưu toàn bộ trạng thái làm việc từ RAM xuống ổ cứng rồi ngắt hoàn toàn nguồn điện (không tốn pin), còn Sleep vẫn duy trì nguồn điện nhỏ để nuôi RAM
+C. Sleep tắt máy hoàn toàn và mất sạch dữ liệu chưa lưu
+D. Hai chế độ hoạt động hoàn toàn giống nhau
+> Hibernate an toàn khi mất điện đột ngột hoặc không dùng máy trong thời gian dài mà vẫn giữ nguyên các cửa sổ đang mở.
+
+Tổ hợp phím tắt nào trên Windows dùng để mở thanh công cụ đa nhiệm Task View (xem tất cả cửa sổ đang mở và tạo màn hình nền ảo Virtual Desktops)?
+A. Windows + E
+*B. Windows + Tab
+C. Windows + R
+D. Windows + M
+> Windows + Tab mở giao diện Task View cho phép quản lý nhiều không gian làm việc ảo (Virtual Desktops) rất tiện lợi.
+
+Trong Windows File Explorer, để hiển thị phần mở rộng (đuôi tệp như .docx, .exe, .jpg) của tất cả các tập tin, ta vào thẻ View -> Show (hoặc nhóm Show/hide) và đánh dấu chọn mục nào?
+A. Hidden items
+*B. File name extensions
+C. Item check boxes
+D. Preview pane
+> Đánh dấu chọn File name extensions giúp người dùng dễ dàng nhận diện định dạng thực sự của tệp, tránh nhầm lẫn tệp thực thi giả mạo.
+
+Trên Windows, ký tự nào được dùng để ngăn cách các cấp thư mục trong đường dẫn tuyệt đối (ví dụ: C:\TaiLieu\TinHoc\Bai1.docx)?
+A. Dấu gạch chéo thuận (/)
+*B. Dấu gạch chéo ngược (\)
+C. Dấu hai chấm (:)
+D. Dấu chấm phẩy (;)
+> Hệ điều hành Windows sử dụng dấu gạch chéo ngược (\) để phân tách tên ổ đĩa và các cấp thư mục con trong đường dẫn tệp.
+
+Khi sử dụng phần mềm gõ tiếng Việt UniKey, tính năng "Chuyển mã nhanh" (mặc định tổ hợp phím Ctrl + Shift + F6) dùng để làm gì?
+A. Đổi màu chữ sang màu đỏ
+*B. Chuyển đổi bảng mã của đoạn văn bản đã sao chép (ví dụ chuyển từ TCVN3 hoặc VNI sang Unicode để sửa lỗi phông chữ)
+C. Dịch văn bản tiếng Việt sang tiếng Pháp
+D. Tự động lưu tệp văn bản
+> Công cụ chuyển mã của UniKey giúp khắc phục nhanh tình trạng văn bản cũ bị lỗi font do khác bảng mã.
+
+Trên Windows, công cụ Snipping Tool (hoặc tổ hợp phím Windows + Shift + S) có chức năng gì?
+A. Cắt ghép video chuyên nghiệp
+*B. Chụp ảnh một vùng màn hình tùy chọn (hình chữ nhật, tự do, cửa sổ hoặc toàn màn hình) và lưu vào bộ nhớ tạm
+C. Chia nhỏ ổ đĩa cứng thành nhiều phân vùng
+D. Nén tệp tin dung lượng lớn
+> Windows + Shift + S kích hoạt nhanh tiện ích chụp cắt màn hình linh hoạt phục vụ chèn minh họa vào tài liệu.
+
+Trong Microsoft Word, thao tác nhấp đúp chuột (Double-click) vào một từ bất kỳ trong văn bản sẽ thực hiện hành động gì?
+A. Xóa từ đó
+*B. Bôi đen (chọn) toàn bộ từ đó
+C. Bôi đen cả đoạn văn bản
+D. Mở từ điển tra nghĩa
+> Trong Word: nhấp đúp chuột chọn 1 từ, giữ Ctrl + nhấp chuột chọn 1 câu, và nhấp chuột 3 lần (Triple-click) chọn cả đoạn văn bản.
+
+Tổ hợp phím tắt nào trong Microsoft Word dùng để giảm cỡ chữ của vùng văn bản đang chọn đi 1 đơn vị (1 pt)?
+A. Ctrl + ]
+*B. Ctrl + [
+C. Ctrl + Shift + <
+D. Alt + -
+> Trong Word, Ctrl + [ giảm cỡ chữ đi 1 pt và Ctrl + ] tăng cỡ chữ lên 1 pt.
+
+Để chuyển đổi nhanh chữ hoa sang chữ thường hoặc viết hoa chữ cái đầu mỗi từ (Change Case) trong Microsoft Word, ta nhấn tổ hợp phím nào?
+A. Ctrl + F3
+*B. Shift + F3
+C. Alt + F3
+D. Windows + F3
+> Nhấn lặp lại Shift + F3 xoay vòng giữa các kiểu: chữ thường (lowercase), Viết Hoa Đầu Từ (Capitalize Each Word) và CHỮ IN HOA (UPPERCASE).
+
+Trong Microsoft Word, công cụ Find (phím tắt Ctrl + F) mở khung điều hướng Navigation bên trái cho phép người dùng thực hiện điều gì ngoài việc tìm từ khóa?
+A. Chỉnh sửa công thức tính toán Excel
+*B. Di chuyển nhanh giữa các đề mục (Headings) và xem thu nhỏ từng trang (Pages) của tài liệu dài
+C. Cài đặt mật khẩu cho máy tính
+D. Gửi email trực tiếp
+> Khung Navigation (Ctrl + F) hiển thị 3 thẻ: Headings (cấu trúc đề mục), Pages (trang thu nhỏ) và Results (kết quả tìm kiếm).
+
+Khi làm việc với bảng (Table) trong Microsoft Word, để căn chỉnh vị trí của văn bản bên trong ô bảng (ví dụ căn chính giữa cả chiều ngang lẫn chiều dọc của ô), ta sử dụng nhóm lệnh nào trong thẻ Layout (Table Tools)?
+A. Merge
+*B. Alignment
+C. Rows & Columns
+D. Table Style Options
+> Nhóm Alignment của Table Layout cung cấp 9 vị trí căn lề kết hợp trên/giữa/dưới và trái/giữa/phải cho nội dung trong ô.
+
+Chức năng Mail Merge (Trộn thư) trong thẻ Mailings của Microsoft Word được sử dụng hiệu quả nhất cho công việc nào?
+A. Kiểm tra lỗi chính tả tiếng Anh
+*B. Tạo hàng loạt thư mời, giấy chứng nhận, phiếu lương có cùng mẫu nội dung nhưng tự động điền thông tin cá nhân riêng biệt của từng người từ một danh sách nguồn (như tệp Excel)
+C. Vẽ biểu đồ hình tròn
+D. Nén dung lượng hình ảnh trong văn bản
+> Mail Merge kết nối tài liệu mẫu chính (Main Document) với nguồn dữ liệu (Data Source) để xuất hàng loạt văn bản cá nhân hóa chỉ trong vài giây.
+
+Trong Microsoft Word, để ngắt phần (Section Break - Next Page) nhằm mục đích thiết lập hướng giấy ngang cho riêng một trang giữa tài liệu mà không ảnh hưởng các trang khác, ta vào thẻ Layout -> Breaks và chọn mục nào?
+A. Page
+*B. Next Page (trong nhóm Section Breaks)
+C. Column
+D. Text Wrapping
+> Section Break (Next Page) chia tài liệu thành các phân vùng độc lập, cho phép định dạng riêng khổ giấy, hướng giấy hoặc Header/Footer cho từng phần.
+
+Trong Microsoft Excel, công thức =AVERAGE(4, 6, 8, 10) trả về kết quả là bao nhiêu?
+A. 6
+*B. 7
+C. 8
+D. 28
+> Hàm AVERAGE tính trung bình cộng của các số: (4 + 6 + 8 + 10) / 4 = 7.
+
+Trong Excel, hàm MID("Tin hoc co ban", 5, 3) trả về chuỗi ký tự nào?
+A. Tin
+*B. hoc
+C. co 
+D. ban
+> Hàm MID(text, start_num, num_chars) bắt đầu từ vị trí thứ 5 (chữ 'h') và trích xuất 3 ký tự liên tiếp, cho kết quả là "hoc".
+
+Trong Microsoft Excel, để nối nội dung văn bản của ô A1 (chứa chữ "Nguyễn") và ô B1 (chứa chữ "An") thành "Nguyễn An" có dấu cách ở giữa, ta sử dụng công thức nào sau đây?
+A. =A1 + " " + B1
+*B. =A1 & " " & B1
+C. =A1 * " " * B1
+D. =SUM(A1, " ", B1)
+> Toán tử & (hoặc hàm CONCAT / CONCATENATE) dùng để ghép nối các chuỗi văn bản trong Excel.
+
+Trong Excel, hàm COUNTBLANK(range) có chức năng gì?
+A. Đếm các ô có chứa giá trị bằng 0
+*B. Đếm số lượng các ô hoàn toàn trống (rỗng) trong một vùng dữ liệu chỉ định
+C. Xóa toàn bộ dữ liệu trong vùng chọn
+D. Đếm các ô chứa công thức
+> COUNTBLANK chỉ đếm những ô chưa nhập bất kỳ dữ liệu nào (lưu ý: ô chứa số 0 không được tính là ô trống).
+
+Trong Microsoft Excel, hàm HLOOKUP(lookup_value, table_array, row_index_num, [range_lookup]) tìm kiếm giá trị theo chiều nào?
+A. Tìm kiếm theo cột dọc từ trên xuống dưới
+*B. Tìm kiếm theo hàng ngang từ trái sang phải ở dòng đầu tiên của bảng dò và trả về giá trị ở dòng chỉ định
+C. Tìm kiếm ngẫu nhiên trong toàn bộ sổ tính
+D. Chỉ tìm kiếm các số âm
+> HLOOKUP (Horizontal Lookup) dò tìm giá trị trên hàng ngang trên cùng của bảng tham chiếu.
+
+Khi nhập ngày tháng năm vào một ô tính Excel (theo định dạng chuẩn hệ thống), Excel thực chất lưu trữ dữ liệu ngày tháng đó dưới dạng kiểu dữ liệu gì?
+A. Chuỗi văn bản thuần túy
+*B. Số nguyên tuần tự (Serial Number, tính từ mốc ngày 01/01/1900 là số 1) nên có thể thực hiện phép cộng trừ ngày tháng
+C. Giá trị logic TRUE/FALSE
+D. Hình ảnh nhúng
+> Nhờ lưu ngày tháng dưới dạng số thứ tự liên tiếp, người dùng có thể lấy ngày kết thúc trừ ngày bắt đầu để tính chính xác số ngày chênh lệch.
+
+Công cụ Wrap Text trên thẻ Home của Microsoft Excel có tác dụng gì khi nội dung văn bản trong một ô quá dài?
+A. Tự động mở rộng độ rộng cột sang bên phải
+*B. Tự động xuống dòng nhiều hàng bên trong chính ô đó để hiển thị đầy đủ nội dung mà không làm tràn sang ô bên cạnh
+C. Cắt bớt phần chữ bị thừa
+D. Xoay chữ nghiêng 45 độ
+> Wrap Text ngắt dòng nội dung gói gọn trong chiều rộng hiện tại của cột bằng cách tự động tăng chiều cao của hàng.
+
+Trong Microsoft PowerPoint, tổ hợp phím nào dùng để tạo một tệp bài trình chiếu mới hoàn toàn (Blank Presentation)?
+A. Ctrl + M
+*B. Ctrl + N
+C. Ctrl + O
+D. Ctrl + S
+> Ctrl + N (New) mở một tệp trình chiếu trắng mới, khác với Ctrl + M dùng để chèn thêm slide mới vào tệp đang mở.
+
+Trong PowerPoint, tính năng Slide Layout (Bố cục trang chiếu) dùng để làm gì?
+A. Chèn âm thanh vào slide
+*B. Lựa chọn cấu trúc sắp xếp sẵn các khung giữ chỗ (Placeholders) cho tiêu đề, văn bản, hình ảnh, biểu đồ trên một slide
+C. Đổi tên tệp bài trình chiếu
+D. Kiểm tra tốc độ mạng Internet
+> Slide Layout cung cấp các khung bố cục chuẩn (như Title Slide, Title and Content, Two Content...) giúp thiết kế slide khoa học và nhanh chóng.
+
+Để thiết lập thời gian tự động chuyển sang trang slide tiếp theo mà không cần người thuyết trình nhấn chuột trong PowerPoint, ta thiết lập ở nhóm nào trên thẻ Transitions?
+A. Preview
+*B. Timing (mục Advance Slide -> đánh dấu After và nhập số giây)
+C. Effect Options
+D. Animation Pane
+> Mục Advance Slide trong nhóm Timing của thẻ Transitions điều khiển cách chuyển slide (khi nhấp chuột On Mouse Click hoặc tự động sau khoảng thời gian After).
+
+Trong PowerPoint, khung Animation Pane (Ngăn hoạt cảnh) trên thẻ Animations giúp người thiết kế làm gì?
+A. Đổi màu nền cho toàn bộ slide
+*B. Quản lý danh sách, thay đổi thứ tự chạy, thời gian trễ (Delay) và tốc độ (Duration) của tất cả các hiệu ứng đối tượng trên slide hiện tại
+C. Chèn bảng tính Excel
+D. Cắt xén hình ảnh
+> Animation Pane hiển thị dòng thời gian trực quan của mọi hiệu ứng trên slide, giúp tinh chỉnh kịch bản xuất hiện chính xác.
+
+Giao thức mạng nào chịu trách nhiệm tự động cấp phát địa chỉ IP động cho các thiết bị khi kết nối vào mạng LAN hoặc Wi-Fi?
+A. DNS
+B. HTTP
+*C. DHCP (Dynamic Host Configuration Protocol)
+D. SMTP
+> Máy chủ DHCP tự động gán địa chỉ IP, Subnet Mask và Default Gateway cho thiết bị mới tham gia mạng, tránh trùng lặp địa chỉ thủ công.
+
+Trong địa chỉ website https://www.example.com:8080/index.html, con số 8080 biểu thị thành phần nào?
+A. Năm thành lập trang web
+*B. Cổng kết nối mạng (Port) của dịch vụ web trên máy chủ
+C. Số lượng người đang truy cập
+D. Dung lượng của tệp index.html
+> Số đứng sau dấu hai chấm trong URL chỉ định cổng giao tiếp (Port) cụ thể trên máy chủ đích.
+
+Khi gửi thư điện tử (Email), chức năng "Đính kèm tệp" (Attach files - biểu tượng chiếc kẹp giấy) thường bị giới hạn dung lượng trực tiếp (ví dụ khoảng 25 MB trên Gmail). Giải pháp tiêu chuẩn nào được sử dụng khi cần gửi tệp video hoặc tài liệu nặng 500 MB qua email?
+A. Đổi tên tệp thành chữ ngắn hơn
+*B. Tải tệp lên dịch vụ lưu trữ đám mây (như Google Drive, OneDrive), thiết lập quyền chia sẻ và chèn đường liên kết (Link) vào nội dung email
+C. Gửi liên tiếp 20 email trống
+D. Nén tệp bằng cách đổi phần mở rộng thành .txt
+> Chia sẻ liên kết từ đám mây vượt qua giới hạn dung lượng đính kèm của máy chủ thư và giúp người nhận tải về nhanh chóng.
+
+Trong tìm kiếm thông tin trên Google, toán tử "OR" (viết in hoa, ví dụ: "tin học" OR "công nghệ thông tin") có tác dụng gì?
+A. Loại bỏ cả hai cụm từ khỏi kết quả tìm kiếm
+*B. Trả về các trang web có chứa ít nhất một trong hai cụm từ khóa được nối bởi toán tử OR
+C. Bắt buộc trang web phải chứa cả hai cụm từ đứng cạnh nhau
+D. Chỉ tìm kiếm trong các trang web của Mỹ
+> Toán tử logic OR mở rộng phạm vi tìm kiếm, hiển thị kết quả khớp với từ khóa thứ nhất hoặc từ khóa thứ hai (hoặc cả hai).
+
+Cookie trên trình duyệt web là gì?
+A. Một loại virus nguy hiểm phá hủy ổ cứng
+*B. Các tệp dữ liệu nhỏ do trang web lưu trên máy tính của người dùng để ghi nhớ trạng thái đăng nhập, giỏ hàng và tùy chọn cá nhân cho các lần truy cập sau
+C. Phần mềm dùng để soạn thảo văn bản
+D. Thiết bị phát sóng Bluetooth
+> Cookie giúp cá nhân hóa trải nghiệm duyệt web và duy trì phiên đăng nhập của người dùng trên website.
+
+Chế độ "Zoom" (Phóng to / Thu nhỏ trang web) trên các trình duyệt web phổ biến có thể điều khiển nhanh bằng tổ hợp phím nào?
+A. Alt + Dấu cộng (+) và Alt + Dấu trừ (-)
+*B. Ctrl + Dấu cộng (+) để phóng to, Ctrl + Dấu trừ (-) để thu nhỏ, và Ctrl + 0 để đưa về mức 100% mặc định
+C. Shift + Dấu cộng (+) và Shift + Dấu trừ (-)
+D. Windows + Dấu cộng (+)
+> Tổ hợp phím Ctrl + (+/-/0) hoặc giữ Ctrl kết hợp lăn con lăn chuột giúp điều chỉnh tỷ lệ hiển thị trang web tức thì.
+
+Hành động nào sau đây thể hiện văn hóa ứng xử văn minh và an toàn trên không gian mạng (Netiquette)?
+A. Viết toàn bộ nội dung email hoặc tin nhắn bằng CHỮ IN HOA để gây sự chú ý
+*B. Tôn trọng quyền riêng tư của người khác, kiểm chứng thông tin trước khi chia sẻ và sử dụng ngôn ngữ lịch sự, chuẩn mực
+C. Đăng tải công khai số điện thoại và địa chỉ nhà riêng của người khác khi chưa được đồng ý
+D. Tự ý lấy bài viết của tác giả khác đăng lại và ghi tên mình mà không trích nguồn
+> Viết toàn bộ bằng chữ in hoa trên mạng thường bị hiểu là đang quát mắng; ứng xử số văn minh đòi hỏi sự tôn trọng, trung thực và tuân thủ bản quyền.
+
+Khi sử dụng máy tính công cộng (tại thư viện, phòng máy thực hành, quán Internet), thao tác bảo mật quan trọng nhất người dùng cần làm sau khi sử dụng xong là gì?
+A. Chỉ cần tắt màn hình máy tính bằng nút nguồn trên màn hình
+*B. Đăng xuất (Log out / Sign out) khỏi tất cả các tài khoản email, mạng xã hội, lưu trữ đám mây và xóa dữ liệu duyệt web cá nhân
+C. Lưu sẵn mật khẩu trên trình duyệt để lần sau vào cho nhanh
+D. Để nguyên cửa sổ hộp thư cá nhân cho người sau dùng tiếp
+> Đăng xuất hoàn toàn khỏi các phiên làm việc ngăn chặn người sử dụng tiếp theo truy cập trái phép vào tài khoản cá nhân của bạn.
+
+Nguyên tắc sao lưu dữ liệu an toàn "3-2-1" được khuyến nghị trong tin học có ý nghĩa gì?
+A. Sử dụng 3 mật khẩu, 2 tài khoản email và 1 trình duyệt web
+*B. Tạo ít nhất 3 bản sao dữ liệu, lưu trên 2 loại phương tiện lưu trữ khác nhau và giữ ít nhất 1 bản sao lưu ở vị trí tách biệt ngoài hiện trường (hoặc trên đám mây)
+C. Mua 3 chiếc máy tính, 2 máy in và 1 máy quét
+D. Sao lưu dữ liệu 3 lần mỗi phút
+> Quy tắc 3-2-1 đảm bảo dữ liệu luôn có thể phục hồi an toàn ngay cả khi xảy ra sự cố hỏng ổ cứng, thiên tai hoặc tấn công mã hóa dữ liệu.

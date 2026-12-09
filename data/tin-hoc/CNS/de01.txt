@@ -1,0 +1,317 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+
+Trong hệ thống lưu trữ dữ liệu máy tính, đơn vị đo thông tin nhỏ nhất là gì và 1 Byte bằng bao nhiêu đơn vị đó?
+*A. Bit; 1 Byte = 8 bit
+B. Byte; 1 Byte = 10 bit
+C. Kilobyte; 1 Byte = 1024 bit
+D. Pixel; 1 Byte = 16 Pixel
+> Bit (Binary Digit) chỉ mang một trong hai giá trị 0 hoặc 1 là đơn vị đo thông tin nhỏ nhất; 8 bit ghép lại tạo thành 1 Byte.
+
+Trong hệ đếm nhị phân của bộ nhớ máy tính, 1 Kilobyte (KB) bằng bao nhiêu Byte?
+A. 1000 Byte
+*B. 1024 Byte
+C. 8000 Byte
+D. 8192 Byte
+> Theo cơ số 2 của hệ nhị phân, 1 KB = 2^10 Byte = 1024 Byte.
+
+Trong hệ thống lưu trữ dữ liệu máy tính, 1 Terabyte (TB) tương đương với bao nhiêu Gigabyte (GB)?
+A. 1000 GB
+*B. 1024 GB
+C. 1024 MB
+D. 2048 GB
+> Mỗi bậc đơn vị bộ nhớ liền kề trong hệ nhị phân hơn kém nhau 1024 lần, do đó 1 TB = 1024 GB.
+
+Bộ phận nào bên trong CPU chịu trách nhiệm thực hiện các phép tính số học (cộng, trừ, nhân, chia) và các phép tính logic (AND, OR, NOT, XOR)?
+A. Khối điều khiển (CU)
+*B. Khối tính toán số học và logic (ALU)
+C. Các thanh ghi (Registers)
+D. Bộ nhớ ROM-BIOS
+> ALU (Arithmetic Logic Unit) là khối xử lý toàn bộ các phép toán số học và so sánh logic bên trong CPU.
+
+Thành phần nào trong CPU làm nhiệm vụ giải mã các lệnh của chương trình và phát tín hiệu điều phối hoạt động của toàn bộ hệ thống máy tính?
+*A. Khối điều khiển (CU)
+B. Khối tính toán số học và logic (ALU)
+C. Bộ nhớ ngoài
+D. Thiết bị xuất dữ liệu
+> Khối điều khiển (Control Unit - CU) đóng vai trò điều hành, giải mã lệnh và kiểm soát luồng dữ liệu giữa các bộ phận máy tính.
+
+Đặc điểm nào sau đây mô tả đúng sự khác biệt giữa bộ nhớ trong ROM và RAM?
+A. Dữ liệu trên RAM được lưu vĩnh viễn kể cả khi tắt máy, còn dữ liệu trên ROM sẽ mất
+B. Cả ROM và RAM đều là thiết bị lưu trữ ngoài của máy tính
+*C. Dữ liệu trên ROM không thể thay đổi và không bị mất khi mất điện; dữ liệu trên RAM sẽ mất đi khi tắt máy
+D. Tốc độ truy xuất của ROM nhanh hơn mọi loại thanh ghi trong CPU
+> ROM chứa chương trình khởi động cố định không bị xóa khi ngắt điện, trong khi RAM là bộ nhớ làm việc tạm thời sẽ mất sạch dữ liệu khi tắt nguồn.
+
+Tốc độ truy xuất dữ liệu của bộ nhớ trong (RAM) thường được đo bằng đơn vị nào?
+A. Vòng/phút (rpm)
+*B. Nano giây (ns)
+C. Điểm ảnh trên inch (dpi)
+D. Bit trên giây (bps)
+> RAM hoạt động bằng mạch điện tử bán dẫn nên có tốc độ truy xuất cực nhanh, tính bằng đơn vị nano giây (ns).
+
+Loại ổ đĩa cứng truyền thống lưu trữ dữ liệu trên bề mặt các đĩa từ quay tròn với tốc độ đo bằng vòng/phút (rpm) là loại nào?
+*A. Ổ đĩa cứng HDD (Hard Disk Drive)
+B. Ổ đĩa thể rắn SSD (Solid State Drive)
+C. Ổ đĩa quang DVD-ROM
+D. Thẻ nhớ Flash
+> HDD sử dụng các phiến đĩa phủ từ tính quay quanh trục cơ học (thường 5400 rpm hoặc 7200 rpm) để đọc/ghi dữ liệu.
+
+Thiết bị nào sau đây thuộc nhóm thiết bị nhập dữ liệu (Input Device) của máy tính?
+A. Máy in (Printer)
+B. Máy chiếu (Projector)
+*C. Máy quét ảnh (Scanner)
+D. Loa (Speaker)
+> Scanner quét hình ảnh, tài liệu giấy để số hóa và đưa dữ liệu vào bên trong máy tính.
+
+Loại mạng máy tính nào được kết nối trong phạm vi hẹp như một văn phòng, một tòa nhà hoặc một trường học?
+*A. LAN (Local Area Network)
+B. MAN (Metropolitan Area Network)
+C. WAN (Wide Area Network)
+D. GAN (Global Area Network)
+> LAN là mạng cục bộ có bán kính kết nối nhỏ trong nội bộ cơ quan, tòa nhà với tốc độ truyền tải nội bộ cao.
+
+Loại mạng máy tính nào được thiết lập trong phạm vi một thành phố (đường kính khoảng 10 km), ví dụ như mạng truyền hình cáp?
+A. LAN (Local Area Network)
+*B. MAN (Metropolitan Area Network)
+C. WAN (Wide Area Network)
+D. PAN (Personal Area Network)
+> MAN là mạng đô thị kết nối các mạng cục bộ trong phạm vi một thành phố với đường kính khoảng 10 km.
+
+Điểm khác biệt cơ bản giữa Virus máy tính và Sâu máy tính (Worm) là gì?
+A. Virus hoạt động độc lập, còn Sâu máy tính bắt buộc phải gắn vào tệp có sẵn
+*B. Sâu máy tính là mã độc lập tự sao chép và lây lan sang máy khác mà không cần lây nhiễm vào các tệp có sẵn trong máy
+C. Virus chỉ lây qua mạng Internet, còn Sâu máy tính chỉ lây qua đĩa mềm
+D. Sâu máy tính không có khả năng tự nhân bản
+> Virus phải ký sinh vào các tệp chương trình có sẵn để lây lan, trong khi Worm tự sao chép và phát tán độc lập qua hệ thống mạng.
+
+Loại phần mềm nào cho phép người dùng tải về dùng thử miễn phí nhưng bị hạn chế về tính năng hoặc thời hạn sử dụng?
+A. Phần mềm miễn phí (Freeware)
+B. Phần mềm mã nguồn mở (Open Source)
+*C. Phần mềm chia sẻ (Shareware)
+D. Phần mềm miền công cộng (Public Domain)
+> Shareware cho phép sử dụng miễn phí trong một khoảng thời gian dùng thử hoặc giới hạn một số tính năng nâng cao trước khi trả phí.
+
+Khoảng cách tối thiểu nên duy trì giữa mắt người sử dụng và màn hình máy tính theo khuyến cáo của công thái học là bao nhiêu?
+A. Ít nhất 30 cm
+*B. Ít nhất 50 cm
+C. Ít nhất 80 cm
+D. Ít nhất 100 cm
+> Khoảng cách tối thiểu từ mắt đến màn hình máy tính nên đạt từ 50 cm trở lên để bảo vệ thị lực.
+
+Trên hệ điều hành Microsoft Windows, ký tự nào sau đây KHÔNG được phép dùng để đặt tên tập tin hoặc thư mục?
+A. Dấu gạch ngang (-) và dấu gạch dưới (_)
+B. Dấu chấm (.) và dấu cách
+*C. Các ký tự *, ?, <, >, |
+D. Các chữ cái tiếng Việt có dấu
+> Windows quy định không được dùng 9 ký tự đặc biệt \ / : * ? " < > | trong tên tập tin và thư mục.
+
+Trong chức năng tìm kiếm của Windows Explorer, ký tự đại diện * và ? có ý nghĩa gì?
+A. * đại diện cho một ký tự bất kỳ; ? đại diện cho nhiều ký tự bất kỳ
+*B. * đại diện cho nhiều ký tự bất kỳ; ? đại diện cho một ký tự bất kỳ
+C. Cả hai đều đại diện cho tối đa 3 ký tự bất kỳ
+D. * dùng để tìm thư mục; ? dùng để tìm tập tin
+> Dấu * thay thế cho một chuỗi ký tự bất kỳ, còn dấu ? chỉ thay thế cho duy nhất một ký tự tại vị trí đó.
+
+Lệnh nào được nhập vào hộp thoại Run (Windows + R) để mở thư mục chứa các chương trình tự động chạy khi khởi động Windows cho người dùng hiện tại?
+*A. shell:Startup
+B. shell:Common Startup
+C. msconfig
+D. regedit
+> Lệnh shell:Startup mở nhanh thư mục khởi động của tài khoản người dùng đang đăng nhập trên Windows.
+
+Khi kết nối máy tính với máy chiếu (Projector) bằng tổ hợp phím Windows + P, tùy chọn nào cho phép hiển thị nội dung khác nhau giữa màn hình máy tính và máy chiếu?
+A. PC screen only
+B. Duplicate
+*C. Extend
+D. Second screen only
+> Chế độ Extend mở rộng màn hình thành hai không gian làm việc độc lập giữa máy tính và máy chiếu.
+
+Bảng mã tiếng Việt nào dưới đây là bộ mã chuẩn quốc tế được quy định sử dụng phổ biến trong soạn thảo văn bản hiện nay?
+A. TCVN3 (ABC)
+B. VNI Windows
+*C. Unicode
+D. VIQR
+> Unicode là bảng mã chuẩn quốc tế giúp hiển thị tiếng Việt thống nhất và không bị lỗi phông khi trao đổi tài liệu.
+
+Trên hệ điều hành Windows, tổ hợp phím nào dùng để xóa vĩnh viễn một tập tin hoặc thư mục mà không đưa vào thùng rác (Recycle Bin)?
+A. Ctrl + Delete
+*B. Shift + Delete
+C. Alt + Delete
+D. Windows + Delete
+> Nhấn Shift + Delete bỏ qua bước lưu tạm vào Recycle Bin và xóa thẳng đối tượng khỏi ổ đĩa.
+
+Tổ hợp phím tắt nào trong Microsoft Windows dùng để mở nhanh cửa sổ File Explorer (Windows Explorer)?
+A. Windows + D
+*B. Windows + E
+C. Windows + R
+D. Windows + L
+> Windows + E là phím tắt mở trực tiếp trình quản lý tệp và thư mục File Explorer.
+
+Trong Microsoft Word, phím Delete và phím Backspace khác nhau như thế nào?
+A. Delete xóa ký tự bên trái con trỏ; Backspace xóa ký tự bên phải con trỏ
+*B. Delete xóa ký tự tại vị trí (bên phải) con trỏ; Backspace xóa ký tự liền trái vị trí con trỏ
+C. Delete xóa cả từ; Backspace xóa một ký tự
+D. Hai phím có chức năng hoàn toàn giống nhau
+> Delete xóa ký tự đứng ngay sau con trỏ soạn thảo, còn Backspace xóa lùi ký tự đứng ngay trước con trỏ.
+
+Tổ hợp phím tắt nào trong Microsoft Word dùng để giãn dòng 1,5 cho đoạn văn bản?
+A. Ctrl + 1
+B. Ctrl + 2
+*C. Ctrl + 5
+D. Ctrl + 0
+> Trong Word, Ctrl + 1 là giãn dòng đơn, Ctrl + 2 là giãn dòng đôi, và Ctrl + 5 là giãn dòng 1,5.
+
+Để định dạng chữ cái lớn đầu đoạn văn bản (Drop Cap) trong Microsoft Word, ta thực hiện thao tác nào?
+A. Vào thẻ Home -> nhóm Font -> chọn Drop Cap
+*B. Vào thẻ Insert -> nhóm Text -> chọn Drop Cap
+C. Vào thẻ Page Layout -> nhóm Page Setup -> chọn Drop Cap
+D. Vào thẻ View -> nhóm Show -> chọn Drop Cap
+> Công cụ Drop Cap nằm trong nhóm Text trên thẻ Insert của thanh Ribbon.
+
+Trong Microsoft Word, tổ hợp phím nào dùng để căn đều hai lề (Justify) cho đoạn văn bản đang chọn?
+A. Ctrl + L
+B. Ctrl + R
+C. Ctrl + E
+*D. Ctrl + J
+> Ctrl + J (Justify) thực hiện căn thẳng hàng cả lề trái và lề phải của đoạn văn bản.
+
+Để ngắt trang thủ công (chuyển sang trang mới ngay tại vị trí con trỏ) trong Microsoft Word, ta nhấn tổ hợp phím nào?
+*A. Ctrl + Enter
+B. Shift + Enter
+C. Alt + Enter
+D. Ctrl + Shift + Enter
+> Ctrl + Enter chèn dấu ngắt trang (Page Break) để đẩy nội dung phía sau sang đầu trang kế tiếp.
+
+Trong Microsoft Word, tổ hợp phím Ctrl + H được sử dụng để mở hộp thoại thực hiện chức năng gì?
+A. Lưu tài liệu với tên khác
+*B. Tìm kiếm và thay thế văn bản (Find and Replace)
+C. Chèn siêu liên kết (Hyperlink)
+D. Mở cửa sổ trợ giúp (Help)
+> Ctrl + H mở thẳng thẻ Replace trong hộp thoại Find and Replace để tìm và thay thế chuỗi ký tự hàng loạt.
+
+Khi làm việc với bảng (Table) trong Microsoft Word, phím Tab dùng để làm gì khi con trỏ đang nằm ở ô cuối cùng (góc dưới bên phải) của bảng?
+A. Di chuyển con trỏ ra ngoài bảng
+*B. Tự động chèn thêm một hàng mới ở cuối bảng
+C. Xóa hàng cuối cùng của bảng
+D. Gộp toàn bộ các ô trong bảng thành một ô
+> Nhấn Tab tại ô cuối cùng bên phải của dòng cuối giúp tạo nhanh thêm một dòng mới cho bảng.
+
+Trong Microsoft Excel, ký hiệu nào bắt buộc phải gõ đầu tiên khi nhập một công thức hoặc hàm vào ô tính?
+*A. Dấu bằng (=)
+B. Dấu hai chấm (:)
+C. Dấu nháy đơn (')
+D. Dấu đô la ($)
+> Mọi công thức tính toán trong Excel đều phải bắt đầu bằng dấu =.
+
+Trong Microsoft Excel, địa chỉ ô nào sau đây là địa chỉ tuyệt đối (cố định cả cột và hàng khi sao chép công thức)?
+A. C4
+B. $C4
+C. C$4
+*D. $C$4
+> Ký hiệu $ đặt trước cả tên cột và số hàng ($C$4) cố định tuyệt đối tọa độ ô tính.
+
+Khi nhập chuỗi số 0987654321 vào ô tính Excel để giữ nguyên chữ số 0 đứng đầu, ta gõ ký tự nào ngay trước dãy số?
+*A. Dấu nháy đơn (')
+B. Dấu nháy kép (")
+C. Dấu thăng (#)
+D. Dấu sao (*)
+> Gõ dấu nháy đơn ' trước dãy số buộc Excel lưu dữ liệu dưới dạng chuỗi văn bản (Text) và không tự động cắt mất số 0 ở đầu.
+
+Trong Microsoft Excel, hàm COUNTA(value1, [value2], ...) thực hiện chức năng gì?
+A. Chỉ đếm các ô chứa giá trị số
+*B. Đếm tất cả các ô không rỗng (có chứa dữ liệu) trong vùng chọn
+C. Tính tổng các ô thỏa mãn điều kiện
+D. Đếm số ô trống trong vùng chọn
+> COUNTA đếm mọi ô có chứa dữ liệu bất kể là số, chữ hay ký tự đặc biệt (chỉ bỏ qua ô rỗng).
+
+Lỗi #VALUE! xuất hiện trong Microsoft Excel khi nào?
+A. Chia một số cho 0
+*B. Kiểu dữ liệu của toán hạng hoặc đối số trong công thức không hợp lệ (ví dụ: cộng một số với một chuỗi chữ)
+C. Độ rộng cột không đủ hiển thị kết quả
+D. Tên hàm viết sai chính tả
+> #VALUE! báo lỗi sai kiểu dữ liệu tham gia phép tính, chẳng hạn thực hiện phép cộng số học trên chuỗi văn bản.
+
+Trong Excel, hàm VLOOKUP(lookup_value, table_array, col_index_num, [range_lookup]) sẽ tìm kiếm chính xác tuyệt đối khi đối số range_lookup nhận giá trị nào?
+*A. 0 hoặc FALSE
+B. 1 hoặc TRUE
+C. 2
+D. -1
+> Tham số cuối cùng bằng 0 (hoặc FALSE) yêu cầu VLOOKUP dò tìm chính xác tuyệt đối giá trị cần tìm.
+
+Để cố định hàng tiêu đề đầu tiên trong bảng tính Excel sao cho khi cuộn trang xuống dưới tiêu đề vẫn giữ nguyên, ta chọn lệnh nào trong thẻ View -> Freeze Panes?
+A. Freeze First Column
+*B. Freeze Top Row
+C. Unfreeze Panes
+D. Split
+> Freeze Top Row khóa cố định hàng số 1 của trang tính khi cuộn dọc.
+
+Trong Microsoft PowerPoint, phím chức năng nào dùng để bắt đầu trình chiếu từ trang slide đầu tiên?
+*A. F5
+B. Shift + F5
+C. F1
+D. F7
+> Phím F5 khởi chạy chế độ trình chiếu toàn màn hình bắt đầu từ Slide số 1.
+
+Trong PowerPoint, tổ hợp phím nào dùng để chèn nhanh một trang slide mới (New Slide)?
+*A. Ctrl + M
+B. Ctrl + N
+C. Ctrl + D
+D. Ctrl + K
+> Ctrl + M thêm một slide mới vào bài trình chiếu hiện tại, còn Ctrl + N tạo một tệp bài trình chiếu mới hoàn toàn.
+
+Công cụ Slide Master trong Microsoft PowerPoint dùng để làm gì?
+A. Chèn nhạc nền cho bài thuyết trình
+*B. Thiết lập định dạng, phông chữ, màu sắc và logo chung cho toàn bộ các slide trong bài trình chiếu
+C. Chuyển đổi bài trình chiếu sang tệp văn bản Word
+D. Kiểm tra lỗi chính tả trên từng slide
+> Slide Master cho phép chỉnh sửa mẫu bố cục gốc để áp dụng đồng bộ cho toàn bộ bài thuyết trình.
+
+Trong PowerPoint, sự khác biệt giữa Transitions và Animations là gì?
+*A. Transitions là hiệu ứng chuyển tiếp giữa các trang slide; Animations là hiệu ứng chuyển động cho các đối tượng bên trong slide
+B. Transitions dùng cho chữ; Animations dùng cho bảng biểu
+C. Transitions chỉ dùng ở slide đầu tiên; Animations dùng cho các slide còn lại
+D. Hai khái niệm này hoàn toàn giống nhau
+> Transitions tạo hiệu ứng chuyển cảnh giữa các trang slide, còn Animations tạo hiệu ứng động cho từng phần tử (chữ, ảnh, hình khối) trên trang.
+
+Dịch vụ nào trên mạng Internet giúp chuyển đổi tên miền dễ nhớ (ví dụ: www.google.com) sang địa chỉ IP dạng số để máy tính có thể kết nối?
+A. HTTP
+*B. DNS (Domain Name System)
+C. FTP
+D. DHCP
+> Hệ thống phân giải tên miền DNS phiên dịch tên miền ký tự thành địa chỉ IP số tương ứng của máy chủ.
+
+Giao thức truyền tải tệp tin chuyên dụng giữa máy khách và máy chủ trên mạng Internet có tên viết tắt là gì?
+A. HTTP
+B. SMTP
+*C. FTP (File Transfer Protocol)
+D. POP3
+> FTP là giao thức chuẩn chuyên dùng để tải lên (Upload) và tải xuống (Download) tệp tin qua mạng.
+
+Trong cấu trúc một địa chỉ trang web (URL) như https://www.chinhphu.vn, phần mở rộng .vn thể hiện điều gì?
+A. Mật khẩu truy cập trang web
+*B. Tên miền cấp cao mã quốc gia Việt Nam (.vn)
+C. Loại trình duyệt web đang sử dụng
+D. Dung lượng của trang web
+> Phần đuôi .vn là tên miền cấp cao mã quốc gia (ccTLD) dành cho Việt Nam.
+
+Khi gửi thư điện tử (Email), mục CC (Carbon Copy) và BCC (Blind Carbon Copy) khác nhau ở điểm nào?
+*A. Người nhận ở CC thấy được danh sách địa chỉ email của nhau, còn người nhận ở BCC thì bị ẩn danh sách địa chỉ với những người khác
+B. CC gửi được tệp đính kèm, còn BCC không gửi được tệp đính kèm
+C. CC gửi thư ngay lập tức, còn BCC hẹn giờ gửi sau 24 giờ
+D. BCC chỉ gửi được cho tối đa 1 người nhận
+> BCC (sao chép ẩn danh) bảo mật danh sách người nhận, tránh lộ địa chỉ email cá nhân khi gửi thư hàng loạt.
+
+Trong tìm kiếm thông tin trên Google, toán tử nào dùng để giới hạn kết quả tìm kiếm chỉ trả về các tệp tin có định dạng cụ thể (ví dụ: chỉ tìm tệp PDF)?
+A. site:
+*B. filetype:
+C. intitle:
+D. link:
+> Cú pháp filetype:pdf lọc kết quả để Google chỉ hiển thị các tài liệu có phần mở rộng .pdf.
+
+Phím chức năng nào trên trình duyệt web (Chrome, Edge, Firefox) dùng để tải lại (Refresh/Reload) trang web hiện tại?
+A. F1
+*B. F5
+C. F11
+D. F12
+> Phím F5 (hoặc Ctrl + R) làm mới và tải lại nội dung của trang web đang mở.

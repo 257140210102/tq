@@ -1,0 +1,316 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+Trong hệ thống máy tính, 1 Megabyte (MB) bằng bao nhiêu Kilobyte (KB)?
+A. 1000 KB
+*B. 1024 KB
+C. 2048 KB
+D. 8192 KB
+> Theo quy ước nhị phân trong tin học, 1 MB = 2^10 KB = 1024 KB.
+
+Đơn vị đo tốc độ xử lý (tần số xung nhịp) của bộ vi xử lý CPU hiện nay thường là đơn vị nào?
+A. Megabyte (MB)
+*B. Gigahertz (GHz)
+C. Vòng/phút (rpm)
+D. Điểm ảnh (Pixel)
+> Tần số xung nhịp của CPU được đo bằng Hertz (Hz), phổ biến ở mức Gigahertz (GHz - hàng tỷ chu kỳ mỗi giây).
+
+Bộ nhớ đệm (Cache) nằm tích hợp ngay bên trong hoặc rất gần CPU có vai trò gì?
+A. Lưu trữ hệ điều hành vĩnh viễn khi tắt máy
+*B. Lưu trữ tạm thời các lệnh và dữ liệu thường xuyên sử dụng để CPU truy xuất nhanh hơn so với lấy từ RAM
+C. Thay thế hoàn toàn ổ đĩa cứng của máy tính
+D. Kết nối máy tính với mạng Internet không dây
+> Cache có tốc độ truy xuất cực nhanh, đóng vai trò trung gian giảm thời gian chờ đợi của CPU khi đọc dữ liệu từ RAM.
+
+Bo mạch chủ (Mainboard / Motherboard) trong thùng máy tính có chức năng chính là gì?
+A. Cung cấp nguồn điện xoay chiều 220V trực tiếp cho màn hình
+*B. Là bảng mạch trung tâm kết nối và truyền dẫn tín hiệu giữa CPU, RAM, ổ cứng, card mở rộng và các thiết bị ngoại vi
+C. Chỉ dùng để lưu trữ dữ liệu hình ảnh và âm thanh
+D. Làm mát toàn bộ phòng làm việc
+> Mainboard là nền tảng mạch điện kết nối vật lý và giao tiếp dữ liệu cho mọi linh kiện phần cứng của máy tính.
+
+Loại ổ đĩa nào sử dụng chip nhớ bán dẫn Flash, không có bộ phận quay cơ học nên truy xuất dữ liệu nhanh và chống sốc tốt?
+A. Ổ đĩa cứng HDD
+*B. Ổ đĩa thể rắn SSD
+C. Ổ đĩa quang CD-ROM
+D. Ổ đĩa mềm
+> SSD lưu trữ dữ liệu trên các chip nhớ điện tử tĩnh nên không phát ra tiếng ồn cơ học và cho tốc độ đọc/ghi vượt trội so với HDD.
+
+Cổng kết nối mạng có dây phổ biến trên máy tính để bàn và laptop sử dụng đầu cắm 8 chân được gọi là cổng gì?
+A. Cổng VGA
+B. Cổng HDMI
+*C. Cổng RJ45 (Ethernet)
+D. Cổng USB-C
+> Cổng RJ45 kết nối cáp mạng xoắn đôi (cáp LAN/Ethernet) để truyền dữ liệu mạng có dây.
+
+Thiết bị nào sau đây vừa thực hiện chức năng nhập dữ liệu vừa thực hiện chức năng xuất dữ liệu (Input/Output)?
+A. Bàn phím
+B. Chuột máy tính
+*C. Màn hình cảm ứng (Touchscreen)
+D. Máy in kim
+> Màn hình cảm ứng vừa hiển thị thông tin hình ảnh ra ngoài (Output) vừa nhận thao tác chạm điều khiển từ người dùng (Input).
+
+Mạng diện rộng WAN (Wide Area Network) có đặc điểm nào sau đây?
+A. Chỉ kết nối các thiết bị trong phạm vi dưới 10 mét
+*B. Kết nối các mạng LAN và MAN trên phạm vi địa lý rộng lớn như liên tỉnh, quốc gia hoặc toàn cầu
+C. Không thể sử dụng đường truyền cáp quang hay vệ tinh
+D. Chỉ hoạt động trong một phòng máy tính duy nhất
+> WAN bao phủ diện tích địa lý rất rộng (quốc gia, châu lục) thông qua hạ tầng viễn thông công cộng hoặc chuyên dụng.
+
+Mạng máy tính toàn cầu kết nối hàng tỷ thiết bị trên khắp thế giới sử dụng bộ giao thức chuẩn TCP/IP được gọi là gì?
+A. Intranet
+*B. Internet
+C. Ethernet
+D. Bluetooth
+> Internet là hệ thống mạng thông tin toàn cầu liên kết các mạng máy tính lớn nhỏ trên toàn thế giới theo bộ giao thức TCP/IP.
+
+Phần mềm hệ thống nào đóng vai trò quản lý tài nguyên phần cứng và làm nền tảng để các phần mềm ứng dụng chạy trên máy tính?
+A. Microsoft Word
+B. Trình duyệt Google Chrome
+*C. Hệ điều hành (Operating System)
+D. Phần mềm nén tệp WinRAR
+> Hệ điều hành (như Windows, macOS, Linux) điều phối phần cứng và cung cấp giao diện cho người dùng cùng các ứng dụng hoạt động.
+
+Loại phần mềm nào công khai mã nguồn gốc, cho phép người dùng tự do nghiên cứu, chỉnh sửa và phân phối lại theo điều khoản giấy phép?
+A. Phần mềm thương mại đóng
+*B. Phần mềm mã nguồn mở (Open Source)
+C. Phần mềm chia sẻ (Shareware)
+D. Phần mềm độc hại (Malware)
+> Open Source Software mở quyền truy cập mã nguồn cho cộng đồng cùng phát triển và tùy biến (ví dụ: Linux, LibreOffice).
+
+Phần mềm gián điệp (Spyware) gây ra nguy cơ gì cho người sử dụng máy tính?
+A. Tự động nâng cấp tốc độ xử lý của CPU
+*B. Âm thầm theo dõi hoạt động, thu thập thông tin cá nhân, mật khẩu và gửi ra bên ngoài mà người dùng không hay biết
+C. Giúp dọn dẹp rác hệ thống định kỳ
+D. Chặn toàn bộ quảng cáo trên trình duyệt web
+> Spyware xâm nhập lén lút để ghi lại thao tác bàn phím, thói quen duyệt web và đánh cắp thông tin nhạy cảm của nạn nhân.
+
+Tư thế ngồi làm việc đúng chuẩn công thái học trước máy tính cần đảm bảo điều kiện nào sau đây?
+A. Cúi gập cổ sát xuống bàn phím để dễ nhìn chữ
+*B. Lưng thẳng có điểm tựa, khuỷu tay tạo góc khoảng 90 độ, cạnh trên màn hình ngang tầm mắt
+C. Đặt màn hình nghiêng lệch hẳn sang một bên vai
+D. Ngồi liên tục 6 tiếng không thay đổi tư thế
+> Giữ thẳng lưng, màn hình ngang tầm mắt và cánh tay vuông góc giúp phòng tránh thoái hóa cột sống và hội chứng ống cổ tay.
+
+Trên hệ điều hành Microsoft Windows, phần mở rộng (đuôi tệp) của một tập tin có ý nghĩa gì?
+A. Cho biết dung lượng của tập tin tính bằng Megabyte
+*B. Giúp hệ điều hành nhận biết định dạng tệp và lựa chọn phần mềm phù hợp để mở tập tin đó
+C. Cho biết ngày giờ tạo lập tập tin
+D. Là mật khẩu bảo vệ tập tin
+> Phần mở rộng sau dấu chấm cuối cùng (như .docx, .xlsx, .pdf, .jpg) xác định kiểu dữ liệu và chương trình liên kết mở tệp.
+
+Tổ hợp phím nào trên Windows dùng để đổi tên nhanh một tập tin hoặc thư mục đang được chọn?
+*A. F2
+B. F5
+C. F11
+D. F12
+> Chọn đối tượng và nhấn phím F2 cho phép chỉnh sửa trực tiếp tên tệp hoặc thư mục.
+
+Tổ hợp phím tắt nào trên Windows giúp chuyển đổi nhanh qua lại giữa các cửa sổ ứng dụng đang mở?
+A. Ctrl + Tab
+*B. Alt + Tab
+C. Shift + Tab
+D. Windows + L
+> Giữ phím Alt và nhấn lặp lại phím Tab hiển thị danh sách thu nhỏ các cửa sổ đang chạy để chuyển đổi tức thì.
+
+Trên Windows, để xem thông tin chi tiết về dung lượng, ngày tạo, đường dẫn và thuộc tính (chỉ đọc, ẩn) của một tập tin, ta nhấn chuột phải vào tập tin đó và chọn mục nào?
+A. Open with
+B. Send to
+*C. Properties
+D. Cut
+> Hộp thoại Properties hiển thị đầy đủ siêu dữ liệu (Metadata) và các thiết lập thuộc tính của tệp tin/thư mục.
+
+Khi sử dụng bộ gõ tiếng Việt (như UniKey) theo kiểu gõ VNI, các phím số 1, 2, 3, 4, 5 tương ứng với các dấu thanh nào?
+*A. Sắc (1), Huyền (2), Hỏi (3), Ngã (4), Nặng (5)
+B. Huyền (1), Sắc (2), Hỏi (3), Ngã (4), Nặng (5)
+C. Sắc (1), Hỏi (2), Huyền (3), Nặng (4), Ngã (5)
+D. Ngang (1), Sắc (2), Huyền (3), Hỏi (4), Ngã (5)
+> Quy ước chuẩn của kiểu gõ VNI: 1 = sắc, 2 = huyền, 3 = hỏi, 4 = ngã, 5 = nặng.
+
+Trong chương trình quản lý tệp của Windows, thao tác Ctrl + X sau đó nhấn Ctrl + V ở thư mục đích tương đương với hành động nào?
+A. Sao chép (Copy) tệp tin sang thư mục đích
+*B. Di chuyển (Move) tệp tin từ vị trí cũ sang thư mục đích
+C. Tạo lối tắt (Shortcut) cho tệp tin
+D. Xóa vĩnh viễn tệp tin
+> Ctrl + X (Cut) kết hợp Ctrl + V (Paste) chuyển hẳn tệp sang vị trí mới và xóa khỏi vị trí ban đầu.
+
+Trong Microsoft Word, tổ hợp phím nào dùng để hoàn tác (hủy bỏ) thao tác vừa thực hiện ngay trước đó?
+*A. Ctrl + Z
+B. Ctrl + Y
+C. Ctrl + U
+D. Ctrl + W
+> Ctrl + Z (Undo) quay lại trạng thái trước thao tác gần nhất; ngược lại Ctrl + Y (Redo) khôi phục thao tác vừa hoàn tác.
+
+Trong Microsoft Word, để bôi đen (chọn) toàn bộ nội dung của văn bản từ đầu đến cuối, ta nhấn tổ hợp phím nào?
+*A. Ctrl + A
+B. Ctrl + B
+C. Ctrl + E
+D. Ctrl + S
+> Ctrl + A (Select All) chọn toàn bộ văn bản và đối tượng trong tài liệu hiện hành.
+
+Để tạo chỉ số dưới (ví dụ: H2O, CO2) trong Microsoft Word, ta sử dụng tổ hợp phím tắt nào?
+*A. Ctrl + =
+B. Ctrl + Shift + =
+C. Alt + =
+D. Shift + -
+> Ctrl + = bật/tắt chế độ Subscript (chỉ số dưới), còn Ctrl + Shift + = tạo chỉ số trên.
+
+Trong Microsoft Word, công cụ Format Painter có tác dụng gì?
+A. Vẽ hình khối tự do lên trang giấy
+*B. Sao chép định dạng của vùng văn bản mẫu và áp dụng cho vùng văn bản khác
+C. Chèn bảng biểu tự động
+D. Đếm tổng số từ trong tài liệu
+> Format Painter sao chép nhanh kiểu chữ, cỡ chữ, màu sắc, căn lề từ một đoạn văn bản sang vị trí khác.
+
+Để thiết lập hướng giấy ngang (Landscape) hoặc dọc (Portrait) cho trang in trong Microsoft Word, ta truy cập vào thẻ nào?
+A. Insert -> Pages
+*B. Layout (hoặc Page Layout) -> Orientation
+C. View -> Zoom
+D. Review -> Tracking
+> Mục Orientation trong nhóm Page Setup của thẻ Layout cho phép chuyển đổi giữa hướng trang dọc và ngang.
+
+Trong Microsoft Word, chức năng Header và Footer dùng để làm gì?
+A. Chia văn bản thành nhiều cột báo
+*B. Tạo tiêu đề đầu trang và chân trang lặp lại tự động trên các trang của tài liệu
+C. Tạo hiệu ứng chữ nghệ thuật WordArt
+D. Kiểm tra lỗi ngữ pháp tiếng Anh
+> Nội dung đặt trong Header (đầu trang) và Footer (chân trang) sẽ tự động hiển thị đồng bộ trên các trang tài liệu (thường dùng chứa số trang, tên chương, tên tài liệu).
+
+Để tạo mục lục tự động trong Microsoft Word, người soạn thảo cần định dạng các tiêu đề chương, mục bằng công cụ nào trước khi chèn mục lục?
+A. Tô đậm và đổi sang màu chữ xanh
+*B. Áp dụng các kiểu tiêu đề chuẩn Styles (Heading 1, Heading 2, Heading 3...)
+C. Đặt tiêu đề vào bên trong bảng 1 ô
+D. Căn giữa và tăng cỡ chữ lên 20pt
+> Công cụ Table of Contents (thẻ References) dựa vào các cấp độ Heading để tự động tổng hợp tiêu đề và số trang tương ứng.
+
+Trong Microsoft Excel, một tệp bảng tính mặc định được gọi là gì và chứa bên trong các trang tính (Worksheet)?
+*A. Workbook (Sổ tính)
+B. Document (Tài liệu)
+C. Presentation (Bài trình chiếu)
+D. Database (Cơ sở dữ liệu)
+> Mỗi tệp Excel là một Workbook (đuôi .xlsx), bên trong bao gồm một hoặc nhiều trang tính Worksheet (Sheet1, Sheet2...).
+
+Trong Excel, địa chỉ vùng dữ liệu hình chữ nhật kéo dài từ ô B2 đến ô D10 được viết đúng cú pháp như thế nào?
+A. B2-D10
+*B. B2:D10
+C. B2;D10
+D. B2..D10
+> Dấu hai chấm (:) là toán tử tham chiếu vùng (Range) xác định toàn bộ các ô nằm giữa ô góc trên bên trái (B2) và ô góc dưới bên phải (D10).
+
+Khi ô tính Excel hiển thị chuỗi ký tự ####### sau khi tính toán một công thức số, nguyên nhân là gì và cách khắc phục ra sao?
+A. Công thức bị chia cho 0; phải sửa lại mẫu số
+*B. Độ rộng của cột quá hẹp không đủ hiển thị hết giá trị số; chỉ cần kéo rộng độ rộng cột
+C. Tên hàm bị viết sai chính tả; phải kiểm tra lại tên hàm
+D. Dữ liệu bị nhiễm virus; phải xóa trang tính
+> ####### không phải lỗi công thức mà chỉ báo hiệu cột hiện tại quá hẹp so với độ dài con số hoặc định dạng ngày tháng.
+
+Trong Microsoft Excel, công thức =MAX(15, 42, 8, 29) trả về kết quả là bao nhiêu?
+A. 8
+B. 15
+*C. 42
+D. 94
+> Hàm MAX trả về giá trị số lớn nhất trong danh sách các đối số được cung cấp, ở đây là 42.
+
+Trong Excel, công thức =IF(7>=5, "Đạt", "Không đạt") cho kết quả hiển thị là gì?
+*A. Đạt
+B. Không đạt
+C. TRUE
+D. Lỗi #NAME?
+> Vì điều kiện 7>=5 là đúng (TRUE), hàm IF trả về tham số thứ hai là chuỗi "Đạt".
+
+Hàm nào trong Microsoft Excel dùng để tính tổng các giá trị số trong một vùng dữ liệu thỏa mãn một điều kiện cho trước?
+A. COUNTIF
+*B. SUMIF
+C. AVERAGEIF
+D. MAXIF
+> SUMIF(range, criteria, [sum_range]) cộng các ô tương ứng đáp ứng tiêu chí lọc criteria.
+
+Trong Excel, hàm LEFT("Tin hoc co ban", 3) trả về kết quả nào?
+*A. Tin
+B. ban
+C. hoc
+D. Tin 
+> Hàm LEFT(text, num_chars) trích xuất 3 ký tự tính từ bên trái sang của chuỗi "Tin hoc co ban", cho kết quả là "Tin".
+
+Để sắp xếp dữ liệu trong một bảng Excel theo thứ tự tăng dần (A đến Z hoặc nhỏ đến lớn), ta sử dụng công cụ nào trong thẻ Data?
+A. Filter
+*B. Sort
+C. Subtotal
+D. Data Validation
+> Công cụ Sort sắp xếp lại các hàng dữ liệu theo một hoặc nhiều cột tiêu chí tăng dần/giảm dần.
+
+Trong Microsoft PowerPoint, phím chức năng nào dùng để bắt đầu trình chiếu ngay tại trang slide đang mở?
+A. F5
+*B. Shift + F5
+C. Alt + F5
+D. Ctrl + F5
+> Shift + F5 khởi chạy trình chiếu trực tiếp từ slide hiện hành thay vì quay lại từ đầu.
+
+Chế độ hiển thị nào trong PowerPoint sắp xếp toàn bộ các slide dưới dạng lưới thu nhỏ trên màn hình để dễ dàng thay đổi thứ tự hoặc xóa nhiều slide?
+A. Normal
+B. Reading View
+*C. Slide Sorter
+D. Notes Page
+> Slide Sorter hiển thị tổng quan tất cả các slide dạng thu nhỏ giúp sắp xếp bố cục bài trình chiếu thuận tiện.
+
+Trong PowerPoint, nhóm hiệu ứng Animations màu đỏ (Exit) có chức năng gì?
+A. Làm đối tượng xuất hiện trên slide
+B. Làm đối tượng nhấp nháy nhấn mạnh tại chỗ
+*C. Làm đối tượng biến mất khỏi trang slide
+D. Chuyển sang trang slide tiếp theo
+> Nhóm hiệu ứng màu đỏ (Exit) điều khiển cách một đối tượng rời đi hoặc biến mất khỏi màn hình trình chiếu.
+
+Để chèn một đoạn video hoặc tệp âm thanh vào trang slide PowerPoint, ta truy cập vào thẻ nào trên thanh Ribbon?
+A. Design
+B. Transitions
+*C. Insert
+D. Animations
+> Nhóm công cụ Media (chứa Video và Audio) nằm ở phía bên phải của thẻ Insert.
+
+Trình duyệt web (Web Browser) có chức năng chính là gì?
+A. Soạn thảo bảng tính tài chính phức tạp
+*B. Phần mềm ứng dụng cho phép người dùng truy cập, hiển thị và tương tác với các trang web trên mạng Internet
+C. Hệ điều hành quản lý phần cứng máy tính
+D. Thiết bị phát sóng Wi-Fi không dây
+> Trình duyệt web (như Google Chrome, Microsoft Edge, Mozilla Firefox) tải và biên dịch mã nguồn trang web thành giao diện trực quan cho người dùng.
+
+Trong thuật ngữ Internet, hành động tải một tệp tin từ máy tính cá nhân của bạn lên máy chủ lưu trữ đám mây (như Google Drive) được gọi là gì?
+A. Download
+*B. Upload
+C. Streaming
+D. Bookmark
+> Upload (tải lên) là quá trình truyền dữ liệu từ thiết bị cục bộ của người dùng lên máy chủ trên mạng.
+
+Tên miền cấp cao .org trong một địa chỉ website thường được sử dụng cho đối tượng nào?
+A. Cơ quan chính phủ
+*B. Các tổ chức phi lợi nhuận, hiệp hội, tổ chức cộng đồng
+C. Cơ sở giáo dục đại học
+D. Nhà cung cấp dịch vụ mạng quân sự
+> .org (Organization) là tên miền quốc tế phổ biến dành cho các tổ chức phi lợi nhuận và cộng đồng.
+
+Khi nhận được một email có tệp đính kèm lạ từ người gửi không rõ danh tính với tiêu đề giật gân yêu cầu mở ngay, hành động an toàn nhất là gì?
+A. Mở tệp đính kèm ngay để xem nội dung là gì
+B. Chuyển tiếp email đó cho tất cả bạn bè cùng xem
+*C. Không mở tệp đính kèm, không nhấp vào đường link lạ và đánh dấu thư rác/lừa đảo (Report spam/phishing)
+D. Trả lời email để hỏi mật khẩu mở tệp
+> Tệp đính kèm từ nguồn lạ thường chứa mã độc (virus, ransomware); tuyệt đối không tải về hay kích hoạt mà cần báo cáo thư rác/lừa đảo.
+
+Chức năng Reply All (Trả lời tất cả) trong thư điện tử (Email) khác với Reply (Trả lời) ở điểm nào?
+A. Reply All chỉ gửi phản hồi cho duy nhất người gửi thư gốc
+*B. Reply All gửi phản hồi đến cả người gửi gốc lẫn tất cả những người có tên trong danh sách To và CC của thư đó
+C. Reply All tự động xóa thư gốc sau khi gửi
+D. Reply All chỉ hoạt động khi có tệp đính kèm
+> Reply chỉ trả lời riêng cho người gửi, còn Reply All gửi câu trả lời tới toàn bộ những người cùng tham gia luồng thư (To và CC).
+
+Khi sử dụng Google Search, việc đặt dấu trừ (-) ngay trước một từ khóa (ví dụ: tin học cơ bản -nâng cao) có tác dụng gì?
+A. Bắt buộc kết quả phải có cả từ nâng cao
+*B. Loại bỏ các trang web có chứa từ khóa đứng sau dấu trừ khỏi danh sách kết quả tìm kiếm
+C. Chỉ tìm kiếm hình ảnh về tin học
+D. Tìm kiếm trên các trang web của chính phủ
+> Toán tử dấu trừ - (viết liền trước từ khóa) giúp loại trừ những kết quả chứa từ không mong muốn để thu hẹp phạm vi tìm kiếm.
+
+Tính năng Bookmark (Dấu trang) trên trình duyệt web dùng để làm gì?
+A. Xóa toàn bộ lịch sử duyệt web
+*B. Lưu lại địa chỉ các trang web yêu thích hoặc thường xuyên truy cập để mở lại nhanh chóng sau này
+C. Chặn toàn bộ cửa sổ quảng cáo bật lên
+D. Tăng tốc độ tải trang web lên gấp đôi
+> Bookmark lưu trữ liên kết URL trên thanh dấu trang của trình duyệt giúp người dùng truy cập lại chỉ bằng một cú nhấp chuột mà không cần nhớ địa chỉ.

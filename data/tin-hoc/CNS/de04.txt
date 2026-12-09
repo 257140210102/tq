@@ -1,0 +1,316 @@
+# Định dạng: mỗi câu cách nhau bằng 1 dòng trống. Phương án đúng có dấu * ở đầu.
+# Dòng bắt đầu bằng > là giải thích (chỉ hiện ở phần xem lại sau khi nộp bài).
+Trong hệ thống lưu trữ máy tính, thứ tự sắp xếp các đơn vị đo dung lượng từ nhỏ đến lớn nào sau đây là ĐÚNG?
+A. Bit -> Byte -> MB -> KB -> GB -> TB
+*B. Bit -> Byte -> KB -> MB -> GB -> TB
+C. Byte -> Bit -> KB -> MB -> TB -> GB
+D. Bit -> KB -> Byte -> MB -> GB -> TB
+> Thứ tự tăng dần chuẩn trong tin học là: Bit (1 bit) -> Byte (8 bit) -> KB (1024 B) -> MB (1024 KB) -> GB (1024 MB) -> TB (1024 GB).
+
+Chuẩn mã hóa ký tự ASCII cơ bản sử dụng bao nhiêu bit để biểu diễn một ký tự (tương đương 1 Byte)?
+A. 4 bit
+*B. 8 bit
+C. 16 bit
+D. 32 bit
+> Bộ mã ASCII chuẩn sử dụng 1 Byte (8 bit) để mã hóa tối đa 2^8 = 256 ký tự chữ cái, chữ số và ký hiệu điều khiển.
+
+Bộ nguồn máy tính (PSU - Power Supply Unit) thực hiện nhiệm vụ gì?
+A. Lưu trữ dữ liệu khi mất điện
+*B. Chuyển đổi dòng điện xoay chiều (AC) từ lưới điện thành dòng điện một chiều (DC) điện áp thấp ổn định cung cấp cho các linh kiện bên trong máy tính
+C. Xử lý đồ họa 3D cho trò chơi
+D. Kết nối máy tính với mạng không dây
+> PSU cung cấp năng lượng điện một chiều chuẩn xác (+3.3V, +5V, +12V) cho bo mạch chủ, CPU, ổ cứng và quạt tản nhiệt.
+
+Thiết bị lưu trữ ngoài nào sử dụng bộ nhớ Flash giao tiếp qua cổng USB, có kích thước nhỏ gọn thuận tiện cho việc sao chép và mang theo dữ liệu di động?
+A. Đĩa cứng gắn trong HDD
+*B. Ổ đĩa Flash USB (USB Flash Drive)
+C. Bộ nhớ ROM-BIOS
+D. Thanh ghi CPU
+> USB Flash Drive là thiết bị lưu trữ di động phổ biến dùng chip nhớ bán dẫn, dễ dàng cắm nóng (Plug and Play) vào cổng USB.
+
+Độ phân giải in ấn của máy in và độ phân giải quét của máy quét (Scanner) thường được đo bằng đơn vị nào?
+A. GHz (Gigahertz)
+*B. DPI (Dots Per Inch - số điểm mực/điểm ảnh trên mỗi inch)
+C. Mbps (Megabit trên giây)
+D. RPM (Vòng trên phút)
+> Chỉ số DPI càng cao thì mật độ điểm trên một inch càng dày, cho chất lượng bản in hoặc bản quét càng sắc nét.
+
+Thiết bị nào sau đây thuộc nhóm thiết bị xuất âm thanh (Output Device) của máy tính?
+A. Micro (Microphone)
+B. Bàn phím
+*C. Loa (Speaker) và Tai nghe (Headphone)
+D. Máy quét (Scanner)
+> Loa và tai nghe chuyển đổi tín hiệu điện tử từ card âm thanh máy tính thành sóng âm thanh truyền tới tai người nghe.
+
+Trong mô hình mạng máy tính Client – Server (Máy khách – Máy chủ), vai trò của Server là gì?
+A. Chỉ dùng để gõ văn bản cá nhân
+*B. Cung cấp tài nguyên, dịch vụ, lưu trữ dữ liệu tập trung và xử lý các yêu cầu gửi đến từ nhiều máy khách (Client)
+C. Là dây cáp nối giữa hai máy tính
+D. Là phần mềm diệt virus trên máy cá nhân
+> Server (máy chủ) có cấu hình mạnh, hoạt động liên tục để quản lý và phục vụ tài nguyên (web, file, cơ sở dữ liệu, email) cho các máy trạm Client.
+
+Công nghệ kết nối không dây tầm ngắn (thường dưới 10 mét) dùng để kết nối các thiết bị ngoại vi như chuột không dây, tai nghe không dây, loa di động với máy tính là gì?
+A. Cáp quang
+*B. Bluetooth
+C. Mạng WAN
+D. Cổng VGA
+> Bluetooth là chuẩn truyền thông không dây cự ly gần tiêu thụ ít năng lượng, chuyên dùng kết nối phụ kiện cá nhân.
+
+Loại phần mềm nào được thiết kế chuyên biệt để phục vụ các nhu cầu công việc cụ thể của người dùng như soạn thảo văn bản, lập bảng tính, chỉnh sửa ảnh, duyệt web?
+A. Phần mềm hệ thống (System Software)
+*B. Phần mềm ứng dụng (Application Software)
+C. Trình điều khiển thiết bị (Device Driver)
+D. Chương trình khởi động BIOS
+> Phần mềm ứng dụng chạy trên nền hệ điều hành nhằm giải quyết các tác vụ nghiệp vụ, học tập và giải trí của người sử dụng.
+
+Trình điều khiển thiết bị (Device Driver) có vai trò gì trong hệ thống máy tính?
+A. Dọn dẹp virus trong bộ nhớ RAM
+*B. Là phần mềm trung gian giúp hệ điều hành giao tiếp và điều khiển chính xác hoạt động của một thiết bị phần cứng cụ thể (như máy in, card đồ họa)
+C. Tăng dung lượng ổ cứng lên gấp đôi
+D. Tạo bài thuyết trình tự động
+> Không có Driver phù hợp, hệ điều hành không thể khai thác đầy đủ tính năng hoặc không nhận diện được thiết bị phần cứng gắn vào.
+
+Hành vi sao chép, cài đặt và sử dụng phần mềm thương mại có bản quyền mà không được phép của tác giả hoặc không mua giấy phép sử dụng (License) được gọi là gì?
+A. Mã nguồn mở
+*B. Vi phạm bản quyền phần mềm (Software Piracy)
+C. Chia sẻ miễn phí hợp pháp
+D. Bảo trì hệ thống
+> Sử dụng phần mềm bẻ khóa (crack) hoặc sao chép trái phép là hành vi vi phạm luật sở hữu trí tuệ và tiềm ẩn nguy cơ nhiễm mã độc rất cao.
+
+Tường lửa (Firewall) trong hệ thống mạng và máy tính có chức năng bảo mật gì?
+A. Làm mát CPU khi chạy quá tải
+*B. Giám sát và kiểm soát luồng dữ liệu ra vào mạng dựa trên các quy tắc bảo mật nhằm ngăn chặn truy cập trái phép từ bên ngoài
+C. Tự động tăng tốc độ tải tệp tin
+D. Phục hồi các tệp tin đã xóa vĩnh viễn
+> Firewall đóng vai trò rào chắn lọc gói tin, ngăn cản tin tặc hoặc phần mềm độc hại xâm nhập trái phép qua kết nối mạng.
+
+Trên hệ điều hành Windows, thư mục mặc định thường lưu trữ các tệp tin được tải xuống từ trình duyệt web là thư mục nào?
+A. Pictures
+B. Music
+*C. Downloads
+D. Desktop
+> Thư mục Downloads là nơi lưu mặc định của hầu hết các trình duyệt web khi người dùng thực hiện thao tác tải tệp về máy.
+
+Tổ hợp phím tắt nào trên hệ điều hành Windows dùng để mở cửa sổ cài đặt hệ thống (Windows Settings)?
+A. Windows + E
+B. Windows + R
+*C. Windows + I
+D. Windows + P
+> Tổ hợp phím Windows + I mở nhanh giao diện Settings để tùy chỉnh mạng, hiển thị, tài khoản, ứng dụng và cập nhật Windows.
+
+Trên Windows, khi muốn chọn nhiều tập tin hoặc thư mục nằm RỜI RẠC (không liền kề nhau) trong một cửa sổ, ta giữ phím nào trong khi nhấp chuột trái chọn từng đối tượng?
+A. Phím Shift
+*B. Phím Ctrl
+C. Phím Alt
+D. Phím Tab
+> Giữ phím Ctrl cho phép chọn từng đối tượng riêng lẻ bất kỳ, còn giữ phím Shift dùng để chọn một dải đối tượng liên tiếp nhau.
+
+Khi kết nối laptop với máy chiếu bằng tổ hợp phím Windows + P, tùy chọn "Second screen only" có tác dụng gì?
+A. Chỉ hiển thị hình ảnh trên màn hình laptop, tắt máy chiếu
+*B. Tắt màn hình laptop và chỉ xuất hình ảnh hiển thị ra màn hình máy chiếu bên ngoài
+C. Hiển thị nội dung giống nhau trên cả hai màn hình
+D. Chia đôi màn hình thành hai vùng làm việc khác nhau
+> Second screen only chuyển toàn bộ tín hiệu xuất hình sang thiết bị hiển thị thứ hai (máy chiếu hoặc màn hình rời) và tắt màn hình chính của laptop.
+
+Trên Windows, để gỡ cài đặt (Uninstall) một phần mềm ứng dụng đúng cách và sạch sẽ, người dùng nên thực hiện thao tác nào?
+A. Xóa biểu tượng Shortcut của phần mềm đó trên màn hình Desktop
+*B. Vào Settings -> Apps (hoặc Control Panel -> Programs and Features), chọn phần mềm và nhấn Uninstall
+C. Đổi tên thư mục cài đặt của phần mềm trong ổ C
+D. Kéo thư mục phần mềm vào thùng rác Recycle Bin
+> Chạy trình gỡ cài đặt chuẩn trong Settings/Control Panel giúp xóa bỏ hoàn toàn tệp chương trình và khóa cấu hình liên quan.
+
+Trong phần mềm gõ tiếng Việt UniKey, tổ hợp phím mặc định dùng để chuyển đổi nhanh giữa chế độ gõ tiếng Việt (chữ V) và chế độ gõ tiếng Anh (chữ E) là tổ hợp nào?
+A. Ctrl + Alt
+*B. Ctrl + Shift (hoặc Alt + Z)
+C. Windows + Space
+D. Shift + Tab
+> UniKey mặc định sử dụng tổ hợp Ctrl + Shift hoặc Alt + Z để bật/tắt nhanh bộ gõ tiếng Việt.
+
+Trong Microsoft Word, tổ hợp phím nào dùng để lưu tài liệu hiện hành (Save)?
+*A. Ctrl + S
+B. Ctrl + O
+C. Ctrl + P
+D. Ctrl + N
+> Ctrl + S (Save) lưu lại các thay đổi của văn bản đang soạn thảo (phím F12 dùng để mở hộp thoại Save As lưu thành bản sao mới).
+
+Trong Microsoft Word, để mở hộp thoại in ấn (Print) nhằm thiết lập máy in, số bản in và phạm vi trang in, ta nhấn tổ hợp phím nào?
+A. Ctrl + I
+*B. Ctrl + P
+C. Ctrl + R
+D. Ctrl + F
+> Ctrl + P (Print) mở nhanh giao diện xem trước khi in và các tùy chọn thiết lập in ấn.
+
+Để thiết lập lề trang giấy (Margins: trên, dưới, trái, phải) cho văn bản trong Microsoft Word theo chuẩn văn bản hành chính, ta vào thẻ nào?
+A. Home -> Paragraph
+B. Insert -> Header & Footer
+*C. Layout (hoặc Page Layout) -> Margins
+D. View -> Page Movement
+> Công cụ Margins nằm đầu tiên trong nhóm Page Setup của thẻ Layout cho phép chọn mẫu lề có sẵn hoặc tùy chỉnh thông số lề (Custom Margins).
+
+Trong Microsoft Word, chức năng Line and Paragraph Spacing dùng để điều chỉnh yếu tố nào của đoạn văn bản?
+A. Kiểu chữ và màu chữ
+*B. Khoảng cách giữa các dòng trong một đoạn và khoảng cách giữa các đoạn văn bản với nhau
+C. Kích thước khổ giấy A4 hay A3
+D. Số lượng cột của bảng biểu
+> Công cụ này kiểm soát độ giãn dòng (Line spacing) và khoảng cách trước/sau đoạn (Before/After paragraph) giúp văn bản thoáng và dễ đọc.
+
+Để tạo danh sách đánh dấu đầu dòng tự động bằng ký hiệu (Bullets) hoặc số thứ tự (Numbering) trong Microsoft Word, ta sử dụng nhóm lệnh nào trên thẻ Home?
+A. Font
+*B. Paragraph
+C. Styles
+D. Editing
+> Các nút lệnh Bullets, Numbering và Multilevel List nằm ở hàng trên cùng của nhóm Paragraph trong thẻ Home.
+
+Trong Microsoft Word, tính năng Track Changes (Theo dõi thay đổi) trong thẻ Review hữu ích nhất trong tình huống nào?
+A. Khi muốn chèn biểu đồ hình cột vào văn bản
+*B. Khi nhiều người cùng hiệu đính, góp ý sửa chữa trên một tài liệu và cần ghi nhận lại mọi thao tác thêm, xóa, sửa để người chủ trì duyệt (Accept/Reject)
+C. Khi muốn tạo mục lục tự động cho sách
+D. Khi muốn bảo vệ tệp bằng mật khẩu mở tệp
+> Track Changes đánh dấu màu sắc và gạch chân/gạch ngang mọi chỉnh sửa, giúp quá trình biên tập nhóm minh bạch và kiểm soát được phiên bản.
+
+Trong Microsoft Word, để chèn số trang tự động vào đầu trang hoặc chân trang tài liệu, ta vào thẻ Insert -> nhóm Header & Footer và chọn lệnh nào?
+A. Text Box
+*B. Page Number
+C. Quick Parts
+D. Bookmark
+> Page Number cho phép chèn số trang tự động cập nhật ở đầu trang (Top of Page), cuối trang (Bottom of Page) và định dạng kiểu đánh số.
+
+Trong Microsoft Excel, ký tự toán tử nào được dùng để thực hiện phép tính lũy thừa (số mũ, ví dụ 2 mũ 3)?
+A. Dấu sao (*)
+B. Dấu gạch chéo (/)
+*C. Dấu mũ (^)
+D. Dấu phần trăm (%)
+> Toán tử ^ thực hiện phép nâng lên lũy thừa trong Excel (ví dụ =2^3 cho kết quả bằng 8).
+
+Trong Microsoft Excel, hàm MIN(number1, [number2], ...) thực hiện chức năng gì?
+A. Tìm giá trị trung bình cộng
+*B. Tìm giá trị số nhỏ nhất trong tập hợp các giá trị được cung cấp
+C. Đếm số ô có giá trị nhỏ hơn 0
+D. Làm tròn số thập phân
+> Hàm MIN trả về con số có giá trị bé nhất trong vùng dữ liệu hoặc danh sách đối số (bỏ qua văn bản và ô trống).
+
+Trong Excel, kết quả của công thức =ROUND(12.3456, 2) là bao nhiêu?
+A. 12.34
+*B. 12.35
+C. 12.3
+D. 12
+> Hàm ROUND(number, num_digits) làm tròn số 12.3456 đến 2 chữ số thập phân; vì chữ số thứ ba là 5 nên làm tròn lên thành 12.35.
+
+Trong Microsoft Excel, hàm LEN("Tin hoc") trả về giá trị bao nhiêu?
+A. 6
+*B. 7
+C. 2
+D. 8
+> Hàm LEN đếm tổng số ký tự có trong chuỗi kể cả dấu cách: T-i-n (3) + dấu cách (1) + h-o-c (3) = 7 ký tự.
+
+Trong Excel, biểu thức điều kiện nào đúng để kiểm tra giá trị tại ô B2 nằm trong khoảng từ 5 đến 10 (bao gồm cả 5 và 10)?
+A. =5<=B2<=10
+*B. =AND(B2>=5, B2<=10)
+C. =OR(B2>=5, B2<=10)
+D. =IF(B2=5..10)
+> Excel không hiểu phép so sánh kép 5<=B2<=10 mà bắt buộc phải dùng hàm logic AND để kết hợp đồng thời hai điều kiện B2>=5 và B2<=10.
+
+Lỗi #N/A xuất hiện trong hàm tìm kiếm VLOOKUP của Excel thường mang ý nghĩa gì?
+A. Chia một số cho 0
+*B. Không tìm thấy giá trị cần dò (lookup_value) trong cột đầu tiên của bảng tham chiếu
+C. Độ rộng cột quá nhỏ
+D. Công thức chứa ký tự tiếng Việt có dấu
+> #N/A (Not Available) báo hiệu giá trị tra cứu không tồn tại trong bảng dữ liệu nguồn.
+
+Tính năng Data Validation (Xác thực dữ liệu) trong thẻ Data của Microsoft Excel dùng để làm gì?
+A. Tạo biểu đồ cột 3D
+*B. Thiết lập quy tắc ràng buộc dữ liệu nhập vào ô tính (ví dụ: chỉ cho phép nhập số nguyên từ 1 đến 10 hoặc tạo danh sách chọn xổ xuống Drop-down list)
+C. Tự động dịch nội dung bảng tính sang ngôn ngữ khác
+D. Xóa toàn bộ công thức trong bảng
+> Data Validation giúp kiểm soát tính hợp lệ của dữ liệu đầu vào, hạn chế tối đa sai sót khi nhập liệu.
+
+Để lặp lại dòng tiêu đề của bảng tính Excel ở đầu mỗi trang giấy khi in một bảng dữ liệu dài nhiều trang, ta thiết lập tại mục nào trong thẻ Page Layout -> Print Titles?
+A. Print Area
+*B. Rows to repeat at top
+C. Columns to repeat at left
+D. Gridlines
+> Rows to repeat at top chỉ định hàng tiêu đề tự động in lặp lại trên đỉnh mỗi trang giấy in tiếp theo.
+
+Trong Microsoft PowerPoint, tệp mẫu thiết kế bài trình chiếu (PowerPoint Template) thường có phần mở rộng mặc định là gì?
+A. .pptx
+*B. .potx
+C. .xlsx
+D. .docx
+> .potx là định dạng tệp khuôn mẫu (Template) lưu sẵn bố cục, bảng màu và phông chữ để tạo các bài trình chiếu mới đồng bộ.
+
+Trong PowerPoint, nhóm hiệu ứng Animations màu vàng (Emphasis) có chức năng gì?
+A. Làm đối tượng bay từ ngoài vào trong slide
+*B. Tạo hiệu ứng nhấn mạnh (như phóng to, xoay tròn, đổi màu, nhấp nháy) cho đối tượng đang hiển thị sẵn trên slide
+C. Làm đối tượng mờ dần và biến mất khỏi slide
+D. Chuyển sang slide cuối cùng
+> Hiệu ứng Emphasis (màu vàng) thu hút sự chú ý của khán giả vào một đối tượng trọng tâm ngay tại vị trí của nó trên slide.
+
+Để chèn một sơ đồ tổ chức, sơ đồ quy trình hoặc biểu đồ phân cấp đẹp mắt có sẵn cấu trúc trong PowerPoint (hoặc Word), ta vào thẻ Insert và chọn công cụ nào?
+A. WordArt
+*B. SmartArt
+C. Screenshot
+D. Symbol
+> SmartArt cung cấp đa dạng các mẫu đồ họa thông minh (Danh sách, Quy trình, Chu kỳ, Phân cấp) giúp trực quan hóa thông tin văn bản.
+
+Trong PowerPoint, tính năng Hyperlink (Siêu liên kết, phím tắt Ctrl + K) cho phép tạo liên kết từ một đối tượng trên slide tới đích đến nào sau đây?
+A. Chỉ liên kết được tới một trang web trên Internet
+*B. Liên kết tới một trang web, một tệp tin khác trên máy tính, hoặc nhảy trực tiếp tới một trang slide bất kỳ trong cùng bài trình chiếu
+C. Chỉ liên kết được tới slide liền kề phía sau
+D. Không thể tạo liên kết trên hình ảnh
+> Hyperlink hỗ trợ điều hướng linh hoạt giữa các slide (Place in This Document), mở tài liệu bên ngoài hoặc truy cập địa chỉ URL.
+
+Địa chỉ MAC (Media Access Control) của một card mạng (Network Interface Card) có đặc điểm gì?
+A. Thay đổi mỗi lần người dùng khởi động lại trình duyệt web
+*B. Là địa chỉ vật lý duy nhất được nhà sản xuất gắn cố định cho từng phần cứng giao tiếp mạng
+C. Giống hệt nhau trên tất cả các máy tính cùng hãng sản xuất
+D. Là mật khẩu đăng nhập mạng Wi-Fi
+> Địa chỉ MAC là mã định danh phần cứng duy nhất (gồm 48 bit biểu diễn dưới dạng 12 ký tự thập lục phân) gắn liền với card mạng.
+
+Dịch vụ lưu trữ đám mây (Cloud Storage) mang lại ưu điểm nổi bật nào cho người dùng cá nhân và văn phòng?
+A. Không cần kết nối mạng Internet vẫn có thể đồng bộ dữ liệu giữa hai châu lục
+*B. Cho phép lưu trữ, truy cập, chỉnh sửa và chia sẻ tệp tin mọi lúc, mọi nơi trên nhiều thiết bị khác nhau thông qua Internet, đồng thời giảm rủi ro mất dữ liệu khi hỏng ổ cứng cục bộ
+C. Tăng dung lượng bộ nhớ RAM vật lý của máy tính
+D. Thay thế hoàn toàn bộ vi xử lý CPU
+> Cloud Storage (như Google Drive, OneDrive, Dropbox) đồng bộ hóa dữ liệu trực tuyến an toàn và hỗ trợ cộng tác thời gian thực.
+
+Trong cấu trúc địa chỉ trang web https://vi.wikipedia.org/wiki/Tin_học, thành phần "https://" được gọi là gì?
+A. Tên miền chính (Domain Name)
+*B. Giao thức truyền tải (Protocol)
+C. Đường dẫn thư mục con (Path)
+D. Tên tệp hình ảnh
+> Phần đứng trước dấu hai chấm và hai gạch chéo (http:// hoặc https://) xác định giao thức truyền thông được trình duyệt sử dụng để kết nối máy chủ.
+
+Khi soạn thảo Email, mục "To" thường được sử dụng cho đối tượng người nhận nào?
+A. Người nhận bản sao ẩn danh
+*B. Người nhận chính trực tiếp của bức thư, thường là người cần đọc và phản hồi hoặc xử lý nội dung chính trong thư
+C. Hệ thống lưu trữ thư nháp
+D. Người quản trị mạng Internet
+> Mục "To" dành cho các người nhận chính thức và trực tiếp của thông điệp, phân biệt với "CC" (người nhận để biết thông tin).
+
+Hành vi gửi hàng loạt thư điện tử quảng cáo, tin nhắn rác không mong muốn tới hàng ngàn địa chỉ email mà người nhận không hề đăng ký được gọi là gì?
+A. Phishing
+*B. Spam (Thư rác)
+C. Backup
+D. Streaming
+> Spam là việc phát tán thông điệp điện tử hàng loạt không được sự đồng ý của người nhận, gây phiền nhiễu và lãng phí tài nguyên mạng.
+
+Chức năng "History" (Lịch sử, phím tắt Ctrl + H) trên trình duyệt web dùng để làm gì?
+A. Xóa hệ điều hành Windows
+*B. Xem lại danh sách các trang web mà người dùng đã truy cập theo mốc thời gian
+C. Tải xuống video từ trang web
+D. Chặn toàn bộ cookie của trang web
+> History lưu nhật ký các URL và thời điểm truy cập giúp người dùng tìm lại trang web đã xem trước đó.
+
+Khi tìm kiếm trên Google, toán tử "intitle:" (ví dụ: intitle:"tin học cơ bản") có tác dụng gì?
+A. Tìm các trang web có chứa cụm từ đó ở phần chân trang
+*B. Chỉ trả về các trang web có chứa từ khóa hoặc cụm từ chỉ định nằm ngay trong thẻ tiêu đề (Title) của trang web đó
+C. Tìm kiếm các tệp âm thanh MP3
+D. Dịch tiêu đề trang web sang tiếng Việt
+> Toán tử intitle: lọc kết quả có độ liên quan rất cao bằng cách yêu cầu từ khóa phải xuất hiện trực tiếp trên tiêu đề bài viết/trang web.
+
+Biện pháp nào sau đây giúp phòng tránh hiệu quả nguy cơ lây nhiễm mã độc qua thiết bị lưu trữ gắn ngoài (USB, thẻ nhớ)?
+A. Luôn bật tính năng tự động chạy (AutoRun) khi cắm USB vào máy
+*B. Quét virus cho thiết bị USB bằng phần mềm bảo mật trước khi mở và tắt tính năng tự động chạy (AutoPlay/AutoRun)
+C. Sao chép toàn bộ tệp lạ trong USB vào ổ đĩa C:\Windows
+D. Tắt phần mềm diệt virus mỗi khi cắm USB của người khác
+> Quét mã độc ngay khi kết nối thiết bị ngoại vi ngăn chặn virus tự động kích hoạt và lây lan vào hệ thống máy tính.

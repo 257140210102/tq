@@ -1,0 +1,30 @@
+Nghiệm của phương trình 2x + 6 = 0 là:
+A. x = 3
+*B. x = -3
+C. x = 6
+D. x = -6
+
+Tập nghiệm của phương trình x² - 5x + 6 = 0 là:
+A. {1; 6}
+B. {-2; -3}
+*C. {2; 3}
+D. {-1; 6}
+
+Biệt thức Δ của phương trình x² + 2x + 1 = 0 bằng:
+A. 4
+B. -4
+*C. 0
+D. 8
+
+Tổng hai nghiệm của phương trình x² - 7x + 10 = 0 là:
+*A. 7
+B. -7
+C. 10
+D. 3
+> Theo định lý Vi-ét, tổng hai nghiệm bằng -b/a = 7.
+
+Phương trình |x| = 4 có nghiệm là:
+A. x = 4
+B. x = -4
+*C. x = 4 hoặc x = -4
+D. Vô nghiệm

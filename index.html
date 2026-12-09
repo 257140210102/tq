@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="auto">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luyện thi trắc nghiệm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="top" hidden>
+    <a href="#/home" class="brand">Luyện thi</a>
+    <nav>
+      <a href="#/home">Đề thi</a>
+      <a href="#/history">Lịch sử</a>
+      <a href="#/settings">Cài đặt</a>
+      <span id="who" class="muted"></span>
+      <button id="logout" class="btn small">Đăng xuất</button>
+    </nav>
+  </header>
+  <div id="warn" class="warn" hidden>Bạn đang mở trang bằng <code>file://</code>. Fetch API sẽ không đọc được file TXT. Hãy chạy bằng Live Server hoặc GitHub Pages.</div>
+  <main id="app"></main>
+  <footer>
+    Website tĩnh, không có máy chủ: tài khoản và lịch sử chỉ lưu trong trình duyệt này (localStorage), không an toàn như hệ thống máy chủ.
+    Các file TXT đề thi được công khai trên GitHub Pages, ai cũng có thể mở xem, kể cả đáp án.
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
